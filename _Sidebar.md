@@ -1,5 +1,5 @@
 * [[Home]]
-  * [[OS]]
+  * OS
     * [[VirtualBox]]
     * [[HyperV]]
     * [[Windows]]
