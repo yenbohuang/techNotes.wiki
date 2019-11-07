@@ -1,5 +1,4 @@
-* [[Home]]
-  * OS
-    * [[VirtualBox]]
-    * [[HyperV]]
-    * [[Windows]]
+* OS
+  * [[VirtualBox]]
+  * [[HyperV]]
+  * [[Windows]]
