@@ -1,2 +1,2 @@
 * [[Windows]]
-* [[Hyper-V]]
+* [[HyperV]]
