@@ -27,3 +27,25 @@ sudo /etc/init.d/mongodb {start|stop|force-stop|restart|force-reload|status}
 Change "bind_ip" in `/etc/mongodb.conf` for remote access. The default binding is "127.0.0.1" (local access).
 
 <http://docs.mongodb.org/manual/administration/configuration/>
+
+# General Mongo DB Shell Method Notes
+
+## Create Index
+
+Single index
+
+```
+db.yourCollection.createIndex( { columnA: 1 } )
+```
+
+Compound index
+
+```
+db.yourCollection.createIndex( { columnA: 1, columnB: -1 } )
+```
+
+Unique index
+
+```
+db.yourCollection.createIndex( { columnA: 1 }, {unique: true} )
+```
