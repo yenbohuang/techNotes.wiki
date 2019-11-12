@@ -16,12 +16,15 @@
   * [[Docker]]
   * [[DockerCompose]]
 * CI
-  * [[Git]]
-  * [[Jenkins]]
-  * [[SonarQube]]
-  * [[StaticCodeAnalysisTools]]
-  * [[Subversion]]
-  * [[Hudson]]
+  * Version Control
+    * [[Git]]
+    * [[Subversion]]
+  * Build Tools
+    * [[Jenkins]]
+    * [[Hudson]]
+  * Code Scanners
+    * [[SonarQube]]
+    * [[StaticCodeAnalysisTools]]
 * Cloud Tools
   * [[Consul]]
     * [[ConsulTemplate]]
