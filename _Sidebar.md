@@ -10,6 +10,7 @@
   * Tools
     * [[DBeaver]]
     * [[SchemaSpy]]
+    * [[OracleSqlDeveloper]]
 * Container
   * [[Docker]]
   * [[DockerCompose]]
