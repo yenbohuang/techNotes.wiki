@@ -6,11 +6,12 @@
   * [[ShellScripts]]
 * Database
   * [[OracleDB]]
+    * [[OracleSqlDeveloper]]
+    * [[SqlPlus]]
   * [[MongoDB]]
   * Tools
     * [[DBeaver]]
     * [[SchemaSpy]]
-    * [[OracleSqlDeveloper]]
 * Container
   * [[Docker]]
   * [[DockerCompose]]
