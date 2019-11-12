@@ -15,7 +15,6 @@
   * [[Subversion]]
   * [[Hudson]]
 * Cloud Tools
-  * Consul
-    * [[UsingConsul]]
+  * [[Consul]]
     * [[ConsulTemplate]]
     * [[ConsulSecurity]]
