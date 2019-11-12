@@ -14,3 +14,8 @@
   * [[StaticCodeAnalysisTools]]
   * [[Subversion]]
   * [[Hudson]]
+* Cloud Tools
+  * Consul
+    * [[UsingConsul]]
+    * [[ConsulTemplate]]
+    * [[ConsulSecurity]]
