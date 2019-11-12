@@ -2,7 +2,14 @@
   * [[VirtualBox]]
   * [[HyperV]]
   * [[Windows]]
-* Container
-  * [[DockerCompose]]
 * Programming Languages
   * [[ShellScripts]]
+* Container
+  * [[DockerCompose]]
+* CI
+  * [[Git]]
+  * [[Jenkins]]
+  * [[SonarQube]]
+  * [[StaticCodeAnalysisTools]]
+  * [[Subversion]]
+  * [[Hudson]]
