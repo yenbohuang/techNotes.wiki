@@ -40,3 +40,20 @@ ImportError: No module named ssl_match_hostname
 
 Download the latest `docker-compose` from github and replace the one which does not run and fix it.
 * <https://docs.docker.com/compose/install/>
+
+# Compose does not support 'deploy' configuration
+
+If you use "deploy" key in docker-compose file, you will see something like this for v3.X format.
+
+```
+WARNING: Some services (grafana, graphite) use the 'deploy' key, which will be ignored.
+Compose does not support 'deploy' configuration - use `docker stack deploy` to deploy to a swarm.
+Creating network "local_botnet" with driver "bridge"
+```
+
+You can run the following command as a workaround:
+```
+docker-compose --compatibility up
+```
+
+Refer to this link for more details: <https://nickjanetakis.com/blog/docker-tip-78-using-compatibility-mode-to-set-memory-and-cpu-limits>
