@@ -13,7 +13,9 @@
       * [[Backup PostgreSQL Schema]]
     * Programming
       * [[PostgreSQL Data Types]]
-      * [[PostgreSQL Syntax]]
+      * [[PostgreSQL Syntax for Create]]
+      * [[PostgreSQL Syntax for Insert]]
+      * [[PostgreSQL Syntax for Select]]
   * [[OracleDB]]
     * [[Oracle SqlDeveloper]]
     * [[SqlPlus]]
