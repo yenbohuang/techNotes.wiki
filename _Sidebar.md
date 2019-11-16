@@ -3,7 +3,7 @@
   * [[HyperV]]
   * [[Windows]]
 * Programming Languages
-  * [[ShellScripts]]
+  * [[Shell Scripts]]
 * Database
   * PostgreSQL
     * Management
