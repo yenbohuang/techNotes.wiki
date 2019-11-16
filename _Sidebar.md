@@ -7,15 +7,15 @@
 * Database
   * PostgreSQL
     * Management
-      * [[InstallPostgreSql]]
-      * [[PostgreSqlConfiguration]]
-      * [[PostgreSqlAccountManagement]]
-      * [[BackupPostgreSqlSchema]]
+      * [[Install PostgreSQL]]
+      * [[PostgreSQL Configuration]]
+      * [[PostgreSQL Account Management]]
+      * [[Backup PostgreSQL Schema]]
     * Programming
-      * [[PostgreSqlDataTypes]]
-      * [[PostgreSqlSyntax]]
+      * [[PostgreSQL Data Types]]
+      * [[PostgreSQL Syntax]]
   * [[OracleDB]]
-    * [[OracleSqlDeveloper]]
+    * [[Oracle SqlDeveloper]]
     * [[SqlPlus]]
   * [[MongoDB]]
   * Tools
@@ -23,7 +23,7 @@
     * [[SchemaSpy]]
 * Container
   * [[Docker]]
-  * [[DockerCompose]]
+  * [[Docker Compose]]
 * CI
   * Version Control
     * [[Git]]
@@ -33,8 +33,8 @@
     * [[Hudson]]
   * Code Scanners
     * [[SonarQube]]
-    * [[StaticCodeAnalysisTools]]
+    * [[Static Code Analysis Tools]]
 * Cloud Tools
   * [[Consul]]
-    * [[ConsulTemplate]]
-    * [[ConsulSecurity]]
+    * [[Consul Template]]
+    * [[Consul Security]]
