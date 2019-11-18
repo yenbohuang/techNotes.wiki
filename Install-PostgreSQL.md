@@ -1,3 +1,7 @@
+# Running by docker container
+
+See details on <https://hub.docker.com/_/postgres>
+
 # Install Portable Version on Windows (Not for Production Usage)
 
 * Download software from <http://www.turnkeylinux.org/postgresql>
