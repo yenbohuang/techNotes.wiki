@@ -108,3 +108,14 @@ docker rm $(docker ps -aq)
 ```
 docker rmi -f $(docker images -aq)
 ```
+
+# Export files in docker container into a tarball
+
+* Get container ID by the following command:
+```
+docker container ls -l
+```
+* Export to tarball
+```
+docker export <container iD> -o my.tar
+```
