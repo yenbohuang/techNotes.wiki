@@ -6,7 +6,7 @@ Refer to the following links for details:
 
 # Building SonarQube and Jenkins on CentOS
 
-Referred to [[Building SonarQube and Jenkins on CentOS]].
+Refer to [[Building SonarQube and Jenkins on CentOS]].
 
 # Using SonarQube in a Developer's Daily Life
 
