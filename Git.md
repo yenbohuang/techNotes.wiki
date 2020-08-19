@@ -216,3 +216,10 @@ git merge master
 ```
 git branch -d <branch name>
 ```
+
+# Git for Windows
+
+## Change user home directory
+
+Point environment variable `HOME` to another folder.
+See details in <https://superuser.com/questions/1183044/how-can-i-change-my-mingw-msys-mintty-home-directory>.
