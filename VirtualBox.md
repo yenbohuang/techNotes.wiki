@@ -26,7 +26,7 @@ See details on <http://askubuntu.com/questions/73589/higher-screen-resolution-fo
 
 Install the following packages before installing add on:
 ```
-sudo yum install kernel-devel gcc make
+sudo yum install kernel-devel gcc make elfutils-libelf-devel
 ```
 
 If you see "Kernel headers not found for target kernel" error, copy installed kernel hearers to folder name which matches the missing one.
