@@ -26,9 +26,15 @@ See details on <http://askubuntu.com/questions/73589/higher-screen-resolution-fo
 
 Install the following packages before installing add on:
 ```
-sudo yum install kernel-devel
-sudo yum install gcc
+sudo yum install kernel-devel gcc
 ```
+
+If you see "Kernel headers not found for target kernel" error, copy installed kernel hearers to folder name which matches the missing one.
+```
+cd /usr/src/kernels
+sudo cp -r <installed version> $(uname -r)
+```
+
 ## Manual install for CentOS
 
 Insert ISO image from VirtualBox menu then
