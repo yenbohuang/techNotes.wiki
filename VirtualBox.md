@@ -26,7 +26,7 @@ See details on <http://askubuntu.com/questions/73589/higher-screen-resolution-fo
 
 Install the following packages before installing add on:
 ```
-sudo yum install kernel-devel gcc
+sudo yum install kernel-devel gcc make
 ```
 
 If you see "Kernel headers not found for target kernel" error, copy installed kernel hearers to folder name which matches the missing one.
@@ -34,6 +34,9 @@ If you see "Kernel headers not found for target kernel" error, copy installed ke
 cd /usr/src/kernels
 sudo cp -r <installed version> $(uname -r)
 ```
+
+See details here:
+- <https://www.dev2qa.com/how-to-resolve-virtualbox-guest-additions-kernel-headers-not-found-for-target-kernel-error/#:~:text=2.,list%20current%20linux%20kernel%20version.&text=Then%20you%20should%20run%20command,install%20your%20CentOS%20linux%20kernel.>
 
 ## Manual install for CentOS
 
