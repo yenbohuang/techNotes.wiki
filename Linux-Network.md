@@ -38,6 +38,8 @@ See details on <https://lecturesnippets.com/lesson/setting-up-ssh-server-in-cent
 
 ## Enable root login over SSH
 
+This is a bad practice. Do not enable root login in production environment.
+
 ### CentOS
 
 * Open `/etc/ssh/sshd_config` and change:
@@ -146,3 +148,29 @@ sudo nmtui
 See details on:
 * <https://www.cyberciti.biz/faq/howto-setting-rhel7-centos-7-static-ip-configuration/>
 * <http://ask.xmodulo.com/configure-static-ip-address-centos7.html>
+
+# Using DHCP address
+
+## CentOS
+After installing CentOS in Virtual Box, the VM is not ready to use NAT network connection. We need to enable DHCP and restart network.
+
+- Edit this config file:
+```
+sudo nano /etc/sysconfig/network-scripts/ifcfg-enp3s0
+```
+
+- Add the following configurations:
+```
+DEVICE=enp3s0
+ONBOOT=yes
+DHCP=yes
+```
+
+- Restart network:
+```
+sudo ifdown enp0s3
+sudo ifup enp0s3
+```
+
+See details on:
+- <https://www.serverlab.ca/tutorials/linux/administration-linux/how-to-configure-centos-7-network-settings/>
