@@ -17,7 +17,6 @@
     - [[SchemaSpy]]
 - Container
   - [[Docker]]
-  - [[Docker Compose]]
 - CI
   - Version Control
     - [[Git]]
