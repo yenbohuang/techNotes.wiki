@@ -39,3 +39,14 @@ See details on <http://askubuntu.com/questions/298487/not-enough-free-disk-space
 See details on:
 * <http://askubuntu.com/questions/462449/update-the-system-from-terminal>
 * <https://help.ubuntu.com/lts/serverguide/installing-upgrading.html>
+
+# Accept insecure SSL certificate
+
+- Install Nexus on Windows 
+- In Linux
+    - Register apt repo
+    - Add docker apt repo PGP file 
+    - Add /etc/apt/sources.list 
+```
+sudo add-apt-repository "deb [arch=amd64] http://<ID>:<PWD>@<Nexus IP>:<Nexus Port>/repository/download.docker.com/ focal stable" 
+```
