@@ -30,5 +30,3 @@
     - [[Static Code Analysis Tools]]
 - Cloud Tools
   - [[Consul]]
-    - [[Consul Template]]
-    - [[Consul Security]]
