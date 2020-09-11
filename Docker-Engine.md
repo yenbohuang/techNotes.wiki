@@ -132,6 +132,7 @@ docker export <container iD> -o my.tar
     - Remember change "HTTP port" in docker group repo proxy config.
     - Remember use "https://registry-1.docker.io", not cloudfare URL.
 - Modify `/etc/docker/daemon.json`
+    - <https://docs.docker.com/registry/insecure/>
     - I don't know how to make it work with hostname, use IP address for now.
 ```
 {
