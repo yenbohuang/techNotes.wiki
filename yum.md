@@ -83,3 +83,19 @@ See details on <https://www.centos.org/forums/viewtopic.php?t=2120>
     sudo yum groupinstall "Fonts"
 
 See details on <https://ask.fedoraproject.org/en/question/7032/how-do-i-install-fonts-in-fedora/>
+
+# Accept insecure SSL certificate
+
+- Add the following in `/etc/yum.conf`
+```
+sslverify=false
+```
+- Add repo
+```
+sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo 
+```
+- Add the following in `/etc/yum.repos.d/docker-ce.repo`
+```
+sslverify=0
+```
+- Change `/etc/yum.conf` back.
