@@ -124,3 +124,25 @@ docker container ls -l
 ```
 docker export <container iD> -o my.tar
 ```
+
+# Pull docker image from Nexus
+
+- Run Nexus on Windows
+    - Remember change "HTTP port" in docker group repo proxy config.
+    - Remember use "https://registry-1.docker.io", not cloudfare URL.
+- Modify `/etc/docker/daemon.json`
+    - I don't know how to make it work with hostname, use IP address for now.
+- You must restart docker engine to pick up config.
+- Login docker
+    - Remember adding port number, or CLI will use 443 (default) port number.
+```
+docker login <Nexus IP>:<Nexus port>
+```
+- See of it works
+```
+docker run <Nexus IP>:<Nexus Port>/hello-world
+```
+- Remember adding "gitlab" in front of "gitlab-ce" because it's tag name is "gitlab/gitlab-ce"
+```
+docker pull <Nexus IP>:<Nexus Port>/gitlab/gitlab-ce 
+```
