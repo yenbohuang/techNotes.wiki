@@ -1,6 +1,5 @@
 - OS
-  - Linux
-    - [[Linux Network]]
+  - [[Linux]]
   - [[VirtualBox]]
   - [[HyperV]]
   - [[Windows]]
