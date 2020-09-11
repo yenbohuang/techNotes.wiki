@@ -155,3 +155,9 @@ docker run <Nexus IP>:<Nexus Port>/hello-world
 ```
 docker pull <Nexus IP>:<Nexus Port>/gitlab/gitlab-ce 
 ```
+- TODO: Fix this issue later
+```
+WARNING! Your password will be stored unencrypted in /home/yenbohuang/.docker/config.json.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/engine/reference/commandline/login/#credentials-store
+```
