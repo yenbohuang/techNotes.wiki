@@ -1,1 +1,4 @@
 - [[Linux Network]]
+- Install Tools
+    - [[apt]]
+    - [[yum]]
