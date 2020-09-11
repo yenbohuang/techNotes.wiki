@@ -1,9 +1,14 @@
 # Install Docker CE
 
-Moved to <https://github.com/yenbohuang/shellscripts/blob/master/ubuntu/docker/install-docker-ce.sh>
-
-* How-to: <https://docs.docker.com/install/linux/docker-ce/ubuntu/>
-* Post install steps: <https://docs.docker.com/install/linux/linux-postinstall/>
+- Ubuntu
+    - <https://github.com/yenbohuang/shellscripts/blob/master/docker/install-docker-ce-ubuntu.sh>
+    - <https://docs.docker.com/install/linux/docker-ce/ubuntu/>
+- CentOS
+    - <https://github.com/yenbohuang/shellscripts/blob/master/docker/install-docker-ce-centos8.sh>
+    - <https://docs.docker.com/engine/install/centos/>
+    - <https://linuxconfig.org/how-to-install-docker-in-rhel-8>
+- Post install steps
+    - <https://docs.docker.com/install/linux/linux-postinstall/>
 
 # Docker + Consul + Swarm + Registrator + Nginx
 
