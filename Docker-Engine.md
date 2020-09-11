@@ -139,6 +139,9 @@ docker export <container iD> -o my.tar
 }
 ```
 - You must restart docker engine to pick up config.
+```
+sudo service docker restart
+```
 - Login docker
     - Remember adding port number, or CLI will use 443 (default) port number.
 ```
