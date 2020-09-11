@@ -133,6 +133,11 @@ docker export <container iD> -o my.tar
     - Remember use "https://registry-1.docker.io", not cloudfare URL.
 - Modify `/etc/docker/daemon.json`
     - I don't know how to make it work with hostname, use IP address for now.
+```
+{
+  "insecure-registries" : ["<Nexus IP>:<Nexus Port>"]
+}
+```
 - You must restart docker engine to pick up config.
 - Login docker
     - Remember adding port number, or CLI will use 443 (default) port number.
