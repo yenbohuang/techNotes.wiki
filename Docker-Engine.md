@@ -4,6 +4,7 @@
     - <https://github.com/yenbohuang/shellscripts/blob/master/docker/install-docker-ce-ubuntu.sh>
     - <https://docs.docker.com/install/linux/docker-ce/ubuntu/>
 - CentOS
+    - Always use the latest CentOS version; it has less issues.
     - <https://github.com/yenbohuang/shellscripts/blob/master/docker/install-docker-ce-centos8.sh>
     - <https://docs.docker.com/engine/install/centos/>
     - <https://linuxconfig.org/how-to-install-docker-in-rhel-8>
