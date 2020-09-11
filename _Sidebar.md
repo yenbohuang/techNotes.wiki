@@ -7,9 +7,7 @@
   - [[Shell Scripts]]
 - Database
   - [[PostgreSQL]]
-  - [[OracleDB]]
-    - [[Oracle SqlDeveloper]]
-    - [[SqlPlus]]
+  - [[Oracle DB]]
   - [[MongoDB]]
   - Tools
     - [[DBeaver]]
