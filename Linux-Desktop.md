@@ -95,6 +95,5 @@ Here are some traps that I don't understand yet:
 - If I login on Virtual Box window already, xrdp always display blank screen.
 
 See the followings for details:
-- <https://ubuntuforums.org/showthread.php?t=2413157>
-- <http://c-nergy.be/blog/?p=6046>
-- <https://c-nergy.be/blog/?p=10043>
+- <https://linuxize.com/post/how-to-install-xrdp-on-ubuntu-20-04/>
+- <https://linuxconfig.org/ubuntu-20-04-gnome-flashback-desktop-installation>
