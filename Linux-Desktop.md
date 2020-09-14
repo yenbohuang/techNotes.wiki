@@ -77,8 +77,6 @@ See details on <http://askubuntu.com/questions/450294/how-to-switch-from-unity-t
 
 ## Install xrdp
 
-You will see a blank screen if you only install xrdp. After some searches on google, modifying "startwm.sh" does not work but this works for me.
-
 ```
 sudo apt install xrdp xserver-xorg-core xorgxrdp
 
@@ -90,7 +88,13 @@ echo xfce4-session > .xsession
 
 sudo service xrdp restart
 ```
+
+Here are some traps that I don't understand yet:
+- You will see a blank screen if you only install xrdp. 
+- Modifying "startwm.sh" does not work and I can only use ".xsession" for each user.
+- If I login on Virtual Box window already, xrdp always display blank screen.
+
 See the followings for details:
-* <https://ubuntuforums.org/showthread.php?t=2413157>
-* <http://c-nergy.be/blog/?p=6046>
-* <https://c-nergy.be/blog/?p=10043>
+- <https://ubuntuforums.org/showthread.php?t=2413157>
+- <http://c-nergy.be/blog/?p=6046>
+- <https://c-nergy.be/blog/?p=10043>
