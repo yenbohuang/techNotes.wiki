@@ -81,9 +81,16 @@ You will see a blank screen if you only install xrdp. After some searches on goo
 
 ```
 sudo apt install xrdp xserver-xorg-core xorgxrdp
+
+# For Xfce
 echo xfce4-session > .xsession
+
+# For Gnome Flashback Metacity
+# echo "gnome-session --session=gnome-flashback-metacity --disable-acceleration-check & gnome-panel" > .xsession
+
 sudo service xrdp restart
 ```
 See the followings for details:
 * <https://ubuntuforums.org/showthread.php?t=2413157>
 * <http://c-nergy.be/blog/?p=6046>
+* <https://c-nergy.be/blog/?p=10043>
