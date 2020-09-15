@@ -1,6 +1,9 @@
+- [[Linux General Commands]]
+- [[Linux Account Management]]
 - [[Linux Network]]
 - [[Linux Desktop]]
-- [[Linux Account Management]]
+- [[Linux Applications]]
 - Install Tools
     - [[apt]]
     - [[yum]]
+    - [[dpkg]]
