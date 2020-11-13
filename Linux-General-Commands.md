@@ -51,6 +51,14 @@ find <path> -type f -name '*.log' -delete
 
 See details on <http://unix.stackexchange.com/questions/116389/recursively-delete-all-files-with-a-given-extension>
 
+# Copy files with specific extension and retain folder structure
+
+```
+cp --parents `find -name \*.properties` /e/temp/props/
+```
+
+See details on <https://stackoverflow.com/questions/15617016/copy-all-files-with-a-certain-extension-from-all-subdirectories>
+
 # Running sudo with environment variables
 
 ```
