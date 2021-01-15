@@ -129,8 +129,12 @@ docker export <container iD> -o my.tar
 # Pull docker image from Nexus
 
 - Run Nexus on Windows
-    - Remember change "HTTP port" in docker group repo proxy config.
-    - Remember use "https://registry-1.docker.io", not cloudfare URL.
+    - <https://help.sonatype.com/repomanager3/formats/docker-registry/proxy-repository-for-docker>
+    - Remember
+        - Change "HTTP port" in docker group repo proxy config.
+        - Use "https://registry-1.docker.io" as URL.
+        - Enable V1 API protocol.
+        - Use "Docker Hub" as index.
 - Modify `/etc/docker/daemon.json`
     - <https://docs.docker.com/registry/insecure/>
     - I don't know how to make it work with hostname, use IP address for now.
