@@ -8,10 +8,11 @@ Contact me at <https://www.linkedin.com/in/yen-bo-huang-b9565774/>
 - [Spring Framework](https://spring.io/blog/category/news)
 - [Linux Foundation](https://www.linuxfoundation.org/newsletter/)
 - [Gitlab](https://about.gitlab.com/blog/)
-- Ubuntu
-- Docker
-- JavaWorld
-- IDG
-- CVE
-- Microsoft
+- [Ubuntu](https://lists.ubuntu.com/mailman/listinfo/ubuntu-news)
+- [Docker](https://www.docker.com/newsletter-subscription)
+- [JavaWorld](https://www.javaworld.com/newsletters/signup.html)
+- [IDG](https://www.idg.com/newsletters/)
+- [CVE](https://cve.mitre.org/news/newsletter.html)
 - Nexus
+- [SonarQube](https://www.sonarqube.org/)
+- Microsoft
