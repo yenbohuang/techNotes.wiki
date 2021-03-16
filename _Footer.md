@@ -5,6 +5,7 @@ Contact me at <https://www.linkedin.com/in/yen-bo-huang-b9565774/>
 This is a convenient list for me to add subscriptions for company emails.
 
 - [Apache Foundation](https://apache.org/foundation/mailinglists.html#foundation-announce)
+- [Cloud Native Computing Foundation](https://www.cncf.io/)
 - [CVE](https://cve.mitre.org/news/newsletter.html)
 - [Docker](https://www.docker.com/newsletter-subscription)
 - [Elastic](https://www.elastic.co/)
