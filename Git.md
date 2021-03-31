@@ -20,7 +20,7 @@
 Configurations are set in `~/.gitconfig`.
 
 ## Set username and email
-```
+```bash
 git config --global user.name "John Doe"
 git config --global user.email johndoe@example.com
 ```
@@ -28,26 +28,26 @@ git config --global user.email johndoe@example.com
 ## Global setting for line ends
 
 Configure Git on OS X or Linux to properly handle line endings
-```
+```bash
 git config --global core.autocrlf input
 ```
 
 Configure Git on Windows to properly handle line endings
-```
+```bash
 git config --global core.autocrlf true
 ```
 
 <https://help.github.com/en/articles/configuring-git-to-handle-line-endings>
 
 ## List settings
-```
+```bash
 git config --list
 ```
 
 # Project
 
 ## Clone a project
-```
+```bash
 git clone https://github.com/libgit2/libgit2
 ```
 
@@ -56,81 +56,81 @@ git clone https://github.com/libgit2/libgit2
 ## Showing file status and current branch name
 
 Show complete details:
-```
+```bash
 git status
 ```
 
 Show simple status:
-```
+```bash
 git status -s
 ```
 
 ## Add a file or directory
-```
+```bash
 git add <file or directory>
 ```
 
 ## Rename a file
-```
+```bash
 git mv <old file name> <new file name>
 ```
 
 ## Revert changes in working directory
-```
+```bash
 git checkout -- <file>
 ```
 
 ## Commit changes
 
 Commit files (no need to use `git add`) with message:
-```
+```bash
 git commit -a -m <message>
 ```
 
 Commit and open default editor:
-```
+```bash
 git commit
 ```
 
 Commit with message:
-```
+```bash
 git commit -m <message>
 ```
 
 Change commit message or add forgotten files:
-```
+```bash
 git commit --amend
 ```
 
 ## Remove a file or directory
-```
+```bash
 git rm <file or directory>
 ```
 
 If you modified the file and added it to the index already, you must force the removal with the -f option:
-```
+```bash
 git rm -f <file or directory>
 ```
 
 Keep the file in your working tree  but  remove  it  from  your  staging  area:
-```
+```bash
 git rm --cached <file or directory>
 ```
 
 ## Unstage a file
-```
+```bash
 git reset HEAD <file>
 ```
 
 ## Delete local commit one-by-one
-```
+```bash
 git reset --hard HEAD^
 ```
 
 # Remote
 
 ## Showing remote information
-```
+```bash
 git remote -v
 git remote show <remote name>
 ```
@@ -138,28 +138,34 @@ git remote show <remote name>
 ## Add a new remote Git repository
 
 Add a new remote Git repository as a remote name:
-```
+```bash
 git remote add <remote name> <url>
 ```
 
 Add a remote for your local git that references upstream:
-```
+```bash
 git remote add upstream <url>
 ```
 
 ## Get data from remote and (try to) merge into working directory
-```
+```bash
 git pull
 ```
 
 ## Push changes to remote
-``` 
+```bash 
 git push <remote name> <branch name>
 ```
 
 Push "master" branch to "origin" server:
-```
+```bash
 git push origin master
+```
+
+## Clean remote tracking branches which were deleted
+
+```bash
+git remote prune origin
 ```
 
 # Branches
@@ -167,53 +173,53 @@ git push origin master
 ## Create/switch branch
 
 Create a branch:
-```
+```bash
 git branch <branch name>
 ```
 
 Switch to a branch:
-```
+```bash
 git checkout <branch name>
 ```
 
 Create and switch to a branch
-```
+```bash
 git checkout -b <branch name>
 ```
 
 ## Push branch
 
 Push a branch to remote:
-```
+```bash
 git push <remote name> <branch name>
 ```
 
 Push a branch to where you pulled it:
-```
+```bash
 git push origin <branch name>
 ```
 
 ## See what tracking branches you have set up
-```
+```bash
 git branch -vv
 ```
 
 ## Merge changes
 
 Merge branch back to master:
-```
+```bash
 git checkout master
 git merge <branch name>
 ```
 
 Update master to branch:
-```
+```bash
 git checkout <branch name>
 git merge master
 ```
 
 ## Delete branch
-```
+```bash
 git branch -d <branch name>
 ```
 
