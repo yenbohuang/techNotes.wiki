@@ -12,6 +12,7 @@ This is a convenient list for me to add subscriptions for company emails.
 - [Gitlab](https://about.gitlab.com/blog/)
 - [IDG](https://www.idg.com/newsletters/)
 - [JavaWorld](https://www.javaworld.com/newsletters/signup.html)
+- [Jenkins](https://www.jenkins.io/mailing-lists/)
 - [Microsoft Source](https://azure.microsoft.com/en-us/resources/join-the-azure-developer-community/)
 - [Nexus](https://blog.sonatype.com/)
   - You need to stay at the page for a while, and a subscription dialog appears at the bottom-left corner.
