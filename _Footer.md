@@ -21,4 +21,5 @@ This is a convenient list for me to add subscriptions for company emails.
 - [O'Reilly](https://www.oreilly.com/emails/newsletters/)
 - [SonarQube](https://www.sonarqube.org/)
 - [Spring Framework](https://spring.io/blog/category/news)
+- [The Hacker News](https://thehackernews.com/#email-outer)
 - [Ubuntu](https://lists.ubuntu.com/mailman/listinfo/ubuntu-news)
