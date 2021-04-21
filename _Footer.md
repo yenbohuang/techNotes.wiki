@@ -9,7 +9,9 @@ This is a convenient list for me to add subscriptions for company emails.
 - [CVE](https://cve.mitre.org/news/newsletter.html)
 - [Docker](https://www.docker.com/newsletter-subscription)
 - [Elastic](https://www.elastic.co/)
-- [Gitlab](https://about.gitlab.com/blog/)
+- Gitlab
+  - https://about.gitlab.com/blog/
+  - https://about.gitlab.com/company/contact/
 - [IDG](https://www.idg.com/newsletters/)
 - [JavaWorld](https://www.javaworld.com/newsletters/signup.html)
 - [Jenkins](https://www.jenkins.io/mailing-lists/)
