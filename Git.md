@@ -223,6 +223,16 @@ git merge master
 git branch -d <branch name>
 ```
 
+## Cherry Pick
+
+- [git cherry-pick says “…38c74d is a merge but no -m option was given”](https://stackoverflow.com/questions/9229301/git-cherry-pick-says-38c74d-is-a-merge-but-no-m-option-was-given/36989757)
+- [Git cherry-pick syntax and merge branches](https://stackoverflow.com/questions/12626754/git-cherry-pick-syntax-and-merge-branches/38669506#38669506)
+
+```bash
+git cherry-pick <commit SHA>
+git cherry-pick -m <# of parent starting from 1> <commit SHA>
+```
+
 # Git for Windows
 
 ## Change user home directory
