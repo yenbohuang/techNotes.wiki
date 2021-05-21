@@ -6,6 +6,8 @@
   - [[Mac OS]]
 - Programming Languages
   - [[Shell Scripts]]
+- IDE
+  - [[Eclipse]]
 - Database
   - [[PostgreSQL]]
   - [[Oracle DB]]
