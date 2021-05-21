@@ -2,34 +2,46 @@
 ## Useful plugins
 
 CI
-* Hudson/Jenkins Mylyn Builds Connector <http://marketplace.eclipse.org/content/hudsonjenkins-mylyn-builds-connector>
+- Hudson/Jenkins Mylyn Builds Connector <http://marketplace.eclipse.org/content/hudsonjenkins-mylyn-builds-connector>
 
 Editors
-* Properties Editor
-  * <https://marketplace.eclipse.org/content/properties-editor>
-  * <http://propedit.osdn.jp/>
-  * Alternate update site: <http://propedit.osdn.jp/eclipse/updates>
-* Markdown Text Editor <https://marketplace.eclipse.org/content/markdown-text-editor>
-* ShellEd <http://sourceforge.net/projects/shelled>. Note that you don't have to download it from sourceforge. Use "help-> Install New Software" and find "Dynamic Languages Toolkit - ShellEd".
+- [Eclipse Papyrus Modeling environment](https://www.eclipse.org/papyrus/)
+- Properties files
+  - [Resource Bundle Editor](https://marketplace.eclipse.org/content/resourcebundle-editor)
+  - [Properties Editor](https://marketplace.eclipse.org/content/properties-editor)
+    - <http://propedit.osdn.jp/>
+    - Alternate update site: <http://propedit.osdn.jp/eclipse/updates>
+- [Markdown Text Editor](https://marketplace.eclipse.org/content/markdown-text-editor)
+- [ShellEd](http://sourceforge.net/projects/shelled)
+  - Note you don't have to download it from sourceforge. Use "help-> Install New Software" and find "Dynamic Languages Toolkit - ShellEd".
 
 Version controls
-* EGit <http://marketplace.eclipse.org/content/egit-git-team-provider>
+- [EGit](http://marketplace.eclipse.org/content/egit-git-team-provider)
+  - Pre-installed in latest Eclipse versions.
+
+Decompiler
+- [Enhanced class decompiler](https://marketplace.eclipse.org/content/enhanced-class-decompiler)
+
+Database
+- [DBEaver](https://marketplace.eclipse.org/content/dbeaver)
+
+Theme
+- [Dark Theme with DevStyle](https://marketplace.eclipse.org/content/darkest-dark-theme-devstyle)
 
 ## Optional plugins
 
 Editors
-* Eclipse CDT
-* PyDev <http://marketplace.eclipse.org/content/pydev-python-ide-eclipse>
+- [PyDev](http://marketplace.eclipse.org/content/pydev-python-ide-eclipse)
 
 Version controls
-* Subclipse <https://marketplace.eclipse.org/content/subclipse>
+- [Subclipse](https://marketplace.eclipse.org/content/subclipse)
 
 Testing
-* TestNG <http://testng.org/doc/eclipse.html>
-* EclEmma <http://www.eclemma.org/>
+- [TestNG](http://testng.org/doc/eclipse.html)
+- [EclEmma](http://www.eclemma.org/)
 
 Others
-* Find bugs <https://marketplace.eclipse.org/content/findbugs-eclipse-plugin>
+- [Find bugs](https://marketplace.eclipse.org/content/findbugs-eclipse-plugin)
 
 # Short-Cuts
 
