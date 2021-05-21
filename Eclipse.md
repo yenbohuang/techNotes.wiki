@@ -2,7 +2,8 @@
 ## Useful plugins
 
 CI
-- Hudson/Jenkins Mylyn Builds Connector <http://marketplace.eclipse.org/content/hudsonjenkins-mylyn-builds-connector>
+- [Hudson/Jenkins Mylyn Builds Connector](http://marketplace.eclipse.org/content/hudsonjenkins-mylyn-builds-connector)
+- [SonarLint](https://marketplace.eclipse.org/content/sonarlint)
 
 Editors
 - [Eclipse Papyrus Modeling environment](https://www.eclipse.org/papyrus/)
