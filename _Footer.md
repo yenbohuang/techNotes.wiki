@@ -13,6 +13,7 @@ This is a convenient list for me to add subscriptions for company emails.
 - Gitlab
   - https://about.gitlab.com/blog/
   - https://about.gitlab.com/company/contact/
+- [HPE Developer](https://developer.hpe.com/)
 - [IDG](https://www.idg.com/newsletters/)
 - [JavaWorld](https://www.javaworld.com/newsletters/signup.html)
 - [Jenkins](https://www.jenkins.io/mailing-lists/)
