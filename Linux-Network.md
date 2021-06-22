@@ -174,3 +174,13 @@ sudo ifup enp0s3
 
 See details on:
 - <https://www.serverlab.ca/tutorials/linux/administration-linux/how-to-configure-centos-7-network-settings/>
+
+# Check DNS and flush DNS cache
+
+```
+sudo systemd-resolve --flush-caches
+dig <FQDN>
+```
+
+See details on:
+- <https://askubuntu.com/questions/2219/how-do-i-clear-the-dns-cache>
