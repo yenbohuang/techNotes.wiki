@@ -184,3 +184,15 @@ dig <FQDN>
 
 See details on:
 - <https://askubuntu.com/questions/2219/how-do-i-clear-the-dns-cache>
+
+# Check hostname by IP
+
+Intranet
+```
+nmblookup -A <IP address>
+```
+
+Internet
+```
+nslookup <IP address>
+```
