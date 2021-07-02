@@ -1,3 +1,10 @@
+# Send `Ctrl + Alt + Del` when using RDP
+
+Run `osk.exe`, press `Ctrl` and `Alt` on physical keyboard, then click at `Del` on On Screen Keyboard (OSK).
+
+See the follow link for more details:
+- https://serverfault.com/questions/359976/send-ctrl-alt-del-to-nested-rdp-session
+
 # Enable remote desktop services
 ```
 netsh firewall set service remotedesktop enable
