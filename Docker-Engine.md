@@ -169,6 +169,8 @@ https://docs.docker.com/engine/reference/commandline/login/#credentials-store
 
 # Scanning local image vulnerabilities
 
+Login docker hub by docker login command and run the following:
+
 ```bash
 docker scan <image name>
 ```
