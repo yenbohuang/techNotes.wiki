@@ -166,3 +166,12 @@ WARNING! Your password will be stored unencrypted in /home/yenbohuang/.docker/co
 Configure a credential helper to remove this warning. See
 https://docs.docker.com/engine/reference/commandline/login/#credentials-store
 ```
+
+# Scanning local image vulnerabilities
+
+```bash
+docker scan <image name>
+```
+
+- https://www.docker.com/blog/bringing-docker-scan-to-linux/
+- https://docs.docker.com/engine/scan/
