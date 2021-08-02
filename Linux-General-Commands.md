@@ -1,6 +1,8 @@
 # Check Ubuntu version
 
-    lsb_release -a
+```bash
+lsb_release -a
+```
 
 # Environment variables
 
@@ -24,8 +26,10 @@ Files with the `.sh` extension in the `/etc/profile.d` directory get executed wh
 
 You can for instance create the file `/etc/profile.d/myenvvars.sh` and set variables like this: 
 
-    export JAVA_HOME=/usr/lib/jvm/jdk1.7.0
-    export PATH=$PATH:$JAVA_HOME/bin
+```bash
+export JAVA_HOME=/usr/lib/jvm/jdk1.7.0
+export PATH=$PATH:$JAVA_HOME/bin
+```
 
 See details on <https://help.ubuntu.com/community/EnvironmentVariables#A.2Fetc.2Fenvironment> 
 
@@ -54,7 +58,7 @@ See details on <https://wiki.ubuntu.com/UtopicUnicorn/ReleaseNotes>
 
 # Decompress files
 
-```
+```bash
 tar -vxjf /mnt/mydownloads/archive.tar.bz2
 tar -vxzf /mnt/mydownloads/archive.tar.gz
 unzip archive.zip -d /home/yenbo.huang/folder
@@ -66,7 +70,7 @@ See details on:
 
 # Enable Time Synchronization
 
-```
+```bash
 sudo apt install chrony
 ```
 
@@ -74,7 +78,7 @@ sudo apt install chrony
 
 # Set Timezone
 
-```
+```bash
 sudo timedatectl set-timezone your_time_zone
 ```
 
@@ -82,20 +86,20 @@ sudo timedatectl set-timezone your_time_zone
 
 # Generate UUID
 
-```
+```bash
 uuidgen
 ```
 
 # Calculate MD5
 
-```
+```bash
 md5sum <filename>
 echo <string> | md5sum
 ```
 
 # Finding files
 
-```
+```bash
 locate <filename>
 find <path> -name <filename>
 which <filename>
@@ -106,7 +110,7 @@ See details on <https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise
 
 # Delete files with extension recursively
 
-```
+```bash
 find <path> -type f -name '*.log' -delete
 ```
 
@@ -114,7 +118,7 @@ See details on <http://unix.stackexchange.com/questions/116389/recursively-delet
 
 # Copy files with specific extension and retain folder structure
 
-```
+```bash
 cp --parents `find -name \*.properties` /e/temp/props/
 ```
 
@@ -122,7 +126,7 @@ See details on <https://stackoverflow.com/questions/15617016/copy-all-files-with
 
 # Running sudo with environment variables
 
-```
+```bash
 sudo <key1>=<value1> <key2>=<value2> .... <command>
 ```
 
@@ -141,7 +145,7 @@ ExecStart=/usr/bin/docker daemon --insecure-registry <url:port> -H fd:// -s over
 
 Run the following commands after changes:
 
-```
+```bash
 #!/bin/sh
 
 sudo systemctl daemon-reload
@@ -155,13 +159,13 @@ See details on <https://www.freedesktop.org/software/systemd/man/systemd.service
 
 - To list top 10 directories eating disk space.
 
-```
+```bash
 du -a ~/ | sort -n -r | head -n 10
 ```
 
 - Display the amount of disk space used by the specified files and for each sub-directory.
 
-```
+```bash
 du
 ```
 
@@ -171,7 +175,7 @@ See details on:
 
 # Output message on both console and log file
 
-```
+```bash
 some-command | tee -a file
 ```
 
@@ -179,8 +183,16 @@ See details on <http://stackoverflow.com/questions/418896/how-to-redirect-output
 
 # Redirect stderr to stdout
 
-```
+```bash
 some-command 2>&1
 ```
 
 See details on <http://superuser.com/questions/71428/what-does-21-do-in-command-line>
+
+# Check owner of a process
+
+```bash
+ps -o user= -p <pid>
+```
+
+See details on <https://unix.stackexchange.com/questions/284934/return-owner-of-process-given-pid/284938>
