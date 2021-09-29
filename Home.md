@@ -6,6 +6,7 @@ This is a convenient list for me to add subscriptions for company emails.
 
 - [Apache Foundation](https://apache.org/foundation/mailinglists.html#foundation-announce)
 - [Azul System](https://www.azul.com/blog/)
+- [Chrome Enterprise Release Notes](https://inthecloud.withgoogle.com/chrome-release-notes/opt-in.html)
 - [Cloud Native Computing Foundation](https://www.cncf.io/)
 - [CVE](https://cve.mitre.org/news/newsletter.html)
 - [Docker](https://www.docker.com/newsletter-subscription)
