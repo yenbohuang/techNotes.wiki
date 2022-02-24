@@ -89,10 +89,9 @@ echo xfce4-session > .xsession
 sudo service xrdp restart
 ```
 
-Here are some traps that I don't understand yet:
-- You will see a blank screen if you only install xrdp. 
-- Modifying "startwm.sh" does not work and I can only use ".xsession" for each user.
-- If I login on Virtual Box window already, xrdp always display blank screen.
+For default desktop environment:
+- https://linuxize.com/post/how-to-install-xrdp-on-ubuntu-20-04/
+- https://www.tecmint.com/install-xrdp-on-ubuntu/
 
 See the followings for details:
 - <https://linuxize.com/post/how-to-install-xrdp-on-ubuntu-20-04/>
