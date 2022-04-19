@@ -17,8 +17,6 @@ sudo service xrdp restart
 
 Follow these blog posts and fix black screen by editing `/etc/xrdp/startwm.sh`:
 - https://www.tecmint.com/install-xrdp-on-ubuntu/
-- https://linuxize.com/post/how-to-install-xrdp-on-ubuntu-20-04/
-
 
 See the followings for details:
 - <https://linuxize.com/post/how-to-install-xrdp-on-ubuntu-20-04/>
