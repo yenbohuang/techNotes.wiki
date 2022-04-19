@@ -1,3 +1,36 @@
+# Ubuntu
+
+## Install xrdp
+
+```
+sudo apt install xrdp
+sudo adduser xrdp ssl-cert
+
+# For Xfce
+echo xfce4-session > .xsession
+
+# For Gnome Flashback Metacity
+# echo "gnome-session --session=gnome-flashback-metacity --disable-acceleration-check & gnome-panel" > .xsession
+
+sudo service xrdp restart
+```
+
+Follow these blog posts and fix black screen by editing `/etc/xrdp/startwm.sh`:
+- https://www.tecmint.com/install-xrdp-on-ubuntu/
+- https://linuxize.com/post/how-to-install-xrdp-on-ubuntu-20-04/
+
+
+See the followings for details:
+- <https://linuxize.com/post/how-to-install-xrdp-on-ubuntu-20-04/>
+- <https://linuxconfig.org/ubuntu-20-04-gnome-flashback-desktop-installation>
+
+## Switch to GNOME from Unity
+	
+* Install GNOME
+* Choose session when login
+
+See details on <http://askubuntu.com/questions/450294/how-to-switch-from-unity-to-gnome>
+
 # Cent OS
 
 ## Switch Desktop Environments
@@ -65,34 +98,3 @@ echo xfce4-session > .xsession
 sudo service xrdp restart
 ```
 See <http://c-nergy.be/blog/?p=6046> for details.
-
-# Ubuntu
-
-## Switch to GNOME from Unity
-	
-* Install GNOME
-* Choose session when login
-
-See details on <http://askubuntu.com/questions/450294/how-to-switch-from-unity-to-gnome>
-
-## Install xrdp
-
-```
-sudo apt install xrdp xserver-xorg-core xorgxrdp
-
-# For Xfce
-echo xfce4-session > .xsession
-
-# For Gnome Flashback Metacity
-# echo "gnome-session --session=gnome-flashback-metacity --disable-acceleration-check & gnome-panel" > .xsession
-
-sudo service xrdp restart
-```
-
-For default desktop environment:
-- https://linuxize.com/post/how-to-install-xrdp-on-ubuntu-20-04/
-- https://www.tecmint.com/install-xrdp-on-ubuntu/
-
-See the followings for details:
-- <https://linuxize.com/post/how-to-install-xrdp-on-ubuntu-20-04/>
-- <https://linuxconfig.org/ubuntu-20-04-gnome-flashback-desktop-installation>
