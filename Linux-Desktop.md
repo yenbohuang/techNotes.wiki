@@ -6,6 +6,13 @@
 sudo apt install xrdp
 sudo adduser xrdp ssl-cert
 
+# switch desktop environment, logout, and login again
+sudo update-alternatives --config x-session-manager
+```
+
+If x-session-manager does not work, create ".xession" manually.
+
+```
 # For Xfce
 echo xfce4-session > .xsession
 
@@ -21,6 +28,7 @@ Follow these blog posts and fix black screen by editing `/etc/xrdp/startwm.sh`:
 See the followings for details:
 - <https://linuxize.com/post/how-to-install-xrdp-on-ubuntu-20-04/>
 - <https://linuxconfig.org/ubuntu-20-04-gnome-flashback-desktop-installation>
+- <https://bytexd.com/switch-desktop-environments-ubuntu-debian-commandline/>
 
 ## Switch to GNOME from Unity
 	
