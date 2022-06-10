@@ -1,5 +1,16 @@
 # Ubuntu
 
+## Install desktop environments
+```
+# KDE, from large to small disk sizes
+sudo apt install kde-full
+sudo apt-get install kde-standard
+sudo apt install kde-plasma-desktop
+
+# Xfce4
+sudo apt install xfce4-session
+```
+
 ## Install xrdp
 
 ```
