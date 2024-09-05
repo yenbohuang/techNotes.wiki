@@ -33,6 +33,10 @@ echo xfce4-session > .xsession
 sudo service xrdp restart
 ```
 
+If everything looks small in remote desktop:
+- Right Click -> Applications -> Settings -> Appearance
+- Change "Windows Scaling" to "2X" under "Settings" tab.
+
 Follow these blog posts and fix black screen by editing `/etc/xrdp/startwm.sh`:
 - https://www.tecmint.com/install-xrdp-on-ubuntu/
 
