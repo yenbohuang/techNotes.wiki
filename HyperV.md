@@ -1,3 +1,5 @@
+# Basic Steps
+
 * Download Ubuntu LTS version which is more stable.
 * Follow this blog and create VM
   * <https://www.windowscentral.com/how-run-linux-distros-windows-10-using-hyper-v>
@@ -20,7 +22,6 @@
       * Manual assign IPv4 address in Ubuntu. For example, if IP is "169.254.141.53" for Windows, assign "169.254.141.101" for Ubuntu.
       * Assign the same subnet mask. For example, "255.255.0.0".
     * Enable sshd.
-  * Install xRDP (since enhanced session does not work for me yet).
   * Install developer tools
     * Google Chrome
     * Java
@@ -36,13 +37,31 @@
     * Containers
       * Docker CE
       * Docker Compose
-* Optional steps
-    * Change resolution <https://metinsaylan.com/8991/how-to-change-screen-resolution-on-ubuntu-18-04-in-hyper-v/>
-      * `sudo nano /etc/default/grub`
-      * Append "video=hyperv_fb:1920x1080"
-        * `GRUB_CMDLINE_LINUX_DEFAULT="quiet splash video=hyperv_fb:1920x1080"`
-      * `sudo update-grub`
-      * Reboot
+
+# Change Resolution
+
+Option 1:
+
+* Follow [this blog](https://superuser.com/questions/1660150/change-screen-resolution-of-ubuntu-vm-in-hyper-v) and set resolution by PowerShell command with "Run as Administrator":
+```
+get-vmvideo <vm name>
+set-vmvideo <vm name> -horizontalresolution:2560 -verticalresolution:1600 -resolutiontype single
+```
+
+Option 2:
+
+* Follow [this blog](https://metinsaylan.com/8991/how-to-change-screen-resolution-on-ubuntu-18-04-in-hyper-v/) and modify GRUB:
+  * `sudo nano /etc/default/grub`
+  * Append "video=hyperv_fb:1920x1080"
+    * `GRUB_CMDLINE_LINUX_DEFAULT="quiet splash video=hyperv_fb:1920x1080"`
+  * `sudo update-grub`
+  * Reboot
+
+If none of them work:
+* Install xRDP (since enhanced session does not work for me yet).
+
+# Optional steps
+
 * Does not work on Win 10 yet
   * Install linux-azure <https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/supported-ubuntu-virtual-machines-on-hyper-v>
   * Run Hyper-V Linux Guest VM Enhancements <https://github.com/Microsoft/linux-vm-tools>
