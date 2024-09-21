@@ -62,6 +62,4 @@ If none of them work:
 
 # Optional steps
 
-* Does not work on Win 10 yet
-  * Install linux-azure <https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/supported-ubuntu-virtual-machines-on-hyper-v>
-  * Run Hyper-V Linux Guest VM Enhancements <https://github.com/Microsoft/linux-vm-tools>
+* Install linux-azure <https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/supported-ubuntu-virtual-machines-on-hyper-v>
