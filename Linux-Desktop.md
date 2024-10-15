@@ -8,7 +8,7 @@ sudo apt-get install kde-standard
 sudo apt install kde-plasma-desktop
 
 # Xfce4
-sudo apt install xfce4-session
+sudo apt install xfce4-session xfce4-panel
 ```
 
 ## Install xrdp
