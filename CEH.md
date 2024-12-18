@@ -1,10 +1,11 @@
-# Websites
+# Useful Websites
 
 | URL | Note |
 |--|--|
 | https://www.netcraft.com | Extract the company’s domains and sub-domains. |
-| https://mattw.io/youtube-metadata/ | Collects singular details of a video, its uploader, playlist and its creator or channel. |
 | https://www.shodan.io/ | Search IoT devices. |
+| https://search.censys.io/?q= | Gather target OS information through passive footprinting. |
+| https://mattw.io/youtube-metadata/ | Collects singular details of a video, its uploader, playlist and its creator or channel. |
 
 # Information Gathering on Websites
 
