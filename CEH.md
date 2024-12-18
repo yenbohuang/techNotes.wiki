@@ -8,7 +8,7 @@
 
 # Information Gathering on Websites
 
-## theHarvester
+Gathers names, emails, IPs, subdomains, and URLs by using multiple public resources.
 https://www.kali.org/tools/theharvester/
 ```
 theHarvester -d microsoft.com -l 200 -b baidu
