@@ -4,6 +4,7 @@
   - [[HyperV]]
   - [[Windows]]
   - [[Mac OS]]
+- [[CEH]]
 - Programming Languages
   - [[Shell Scripts]]
 - IDE
