@@ -9,8 +9,7 @@
 # Information Gathering on Websites
 
 ## theHarvester
-
-This tool gathers emails, subdomains, hosts, employee names, open ports, and banners from different public sources such as search engines, PGP key servers, and the SHODAN computer database as well as uses Google, Bing, SHODAN, etc. to extract valuable information from the target domain.
+https://www.kali.org/tools/theharvester/
 ```
 theHarvester -d microsoft.com -l 200 -b baidu
 ```
