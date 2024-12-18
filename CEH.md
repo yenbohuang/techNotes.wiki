@@ -2,4 +2,6 @@
 
 | URL | Note |
 |--|--|
-| https://www.netcraft.com | Extract the company’s domains and sub-domains|
+| https://www.netcraft.com | Extract the company’s domains and sub-domains. |
+| https://mattw.io/youtube-metadata/ | Collects singular details of a video, its uploader, playlist and its creator or channel. |
+| https://www.shodan.io/ | Search IoT devices. |
