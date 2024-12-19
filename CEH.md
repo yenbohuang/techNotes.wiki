@@ -1,10 +1,21 @@
+# EC-Council Websites
+
+| URL | Note |
+|--|--|
+| https://aspen.eccouncil.org/ | Main portal for certificates, renewal, etc. |
+| https://codered.eccouncil.org | Online learning |
+| https://cert.eccouncil.org/ece-policy.html | ECE Policy |
+| https://bookshelf.vitalsource.com | Training manual |
+| https://eccouncil.learnondemand.net/User/Register?OrganizationId=1133 | iLab |
+| https://www.eccexam.com/ | Exam center |
+
 # Useful Websites
 
 | URL | Note |
 |--|--|
 | https://www.netcraft.com | Extract the company’s domains and sub-domains. |
-| https://www.shodan.io/ | Search IoT devices. |
 | https://search.censys.io/?q= | Gather target OS information through passive footprinting. |
+| https://www.shodan.io/ | Search IoT devices. |
 | https://mattw.io/youtube-metadata/ | Collects singular details of a video, its uploader, playlist and its creator or channel. |
 
 # Information Gathering on Websites
