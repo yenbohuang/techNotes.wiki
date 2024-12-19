@@ -16,6 +16,7 @@
 |--|--|
 | https://www.netcraft.com | Extract the company’s domains and sub-domains. |
 | https://search.censys.io/?q= | Gather target OS information through passive footprinting. |
+| https://centralops.net | Investigate domains and IP addresses, DNS records, traceroute, nslookup, whois searches, etc. |
 | https://www.shodan.io/ | Search IoT devices. |
 | https://mattw.io/youtube-metadata/ | Collects singular details of a video, its uploader, playlist and its creator or channel. |
 
@@ -31,3 +32,14 @@ A fast and flexible crawler designed for open source intelligence (OSINT). https
 python3 photon.py -u http://www.certifiedhacker.com
 python3 photon.py -u http://www.certifiedhacker.com -l 3 -t 200 --wayback
 ```
+
+Automates the process of Google Based Recon AKA Google Dorking. https://github.com/TebbaaX/GRecon
+```
+python3 grecon.py
+```
+
+# Windows Applications
+
+| URL | Note |
+|--|--|
+| https://www.httrack.com/ | Easy-to-use offline browser utility. |
