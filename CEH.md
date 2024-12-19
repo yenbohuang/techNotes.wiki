@@ -8,6 +8,7 @@
 | https://bookshelf.vitalsource.com | Training manual |
 | https://eccouncil.learnondemand.net/User/Register?OrganizationId=1133 | iLab |
 | https://www.eccexam.com/ | Exam center |
+| http://www.certifiedhacker.com | Target website for hacking practice. |
 
 # Useful Websites
 
@@ -20,8 +21,13 @@
 
 # Information Gathering on Websites
 
-Gathers names, emails, IPs, subdomains, and URLs by using multiple public resources.
-https://www.kali.org/tools/theharvester/
+Gathers names, emails, IPs, subdomains, and URLs by using multiple public resources. https://www.kali.org/tools/theharvester/
 ```
 theHarvester -d microsoft.com -l 200 -b baidu
+```
+
+A fast and flexible crawler designed for open source intelligence (OSINT). https://www.kali.org/tools/photon/
+```
+python3 photon.py -u http://www.certifiedhacker.com
+python3 photon.py -u http://www.certifiedhacker.com -l 3 -t 200 --wayback
 ```
