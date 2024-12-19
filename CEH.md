@@ -38,6 +38,12 @@ Automates the process of Google Based Recon AKA Google Dorking. https://github.c
 python3 grecon.py
 ```
 
+Collect word list for password crackers. https://www.kali.org/tools/cewl/
+```
+cewl -d 2 -m 5 https://www.certifiedhacker.com
+cewl -w wordlist.txt -d 2 -m 5 https://www.certifiedhacker.com
+```
+
 # Windows Applications
 
 | URL | Note |
