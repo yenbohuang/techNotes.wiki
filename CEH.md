@@ -9,7 +9,7 @@
 | https://eccouncil.learnondemand.net/User/Register?OrganizationId=1133 | iLab |
 | https://www.eccexam.com/ | Exam center |
 | http://www.certifiedhacker.com | Target website for hacking practice. |
-| http://www.kloth.net/services/nslookup.php | 
+
 
 # Useful Websites
 
