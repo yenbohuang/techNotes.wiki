@@ -58,7 +58,7 @@ Network tracerouting.
 traceroute www.certifiedhacker.com
 ```
 
-Footprinting a Target using Recon-ng.
+[recon-ng](https://www.kali.org/tools/recon-ng/): Footprinting a Target using Recon-ng.
 - Ignore all errors when running the following commands.
 ```
 # Init recon-g console.
