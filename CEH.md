@@ -53,6 +53,51 @@ cewl -w wordlist.txt -d 2 -m 5 https://www.certifiedhacker.com
 ./dnsrecon.py -r 162.241.216.0-162.241.216.255
 ```
 
+Network tracerouting.
+```
+traceroute www.certifiedhacker.com
+```
+
+Footprinting a Target using Recon-ng.
+- Ignore all errors when running the following commands.
+```
+# Init recon-g console.
+recon-ng
+
+# The following commands are run under recon-ng console.
+
+> marketplace install all
+> modules search
+
+> workspaces create CEH
+> workspaces list
+
+> db insert domains
+> show domains
+
+> modules load brute
+> modules load recon/domains-hosts/brute_hosts
+> run
+
+> back
+> modules load recon/domains-hosts/bing_domain_web
+> run
+
+> back
+> modules load reverse_resolve
+> modules load recon/hosts-hosts/reverse_resolve
+> run
+> show hosts
+
+> back
+> modules load reporting
+> modules load reporting/html
+> options set FILENAME /home/attacker/Desktop/results.html
+> options set CREATOR [your name]
+> options set CUSTOMER Certifiedhacker Networks
+> run
+```
+
 ## Windows
 
 Querying the DNS to obtain a domain name or IP address mapping or for any other specific DNS record.
@@ -67,6 +112,11 @@ nslookup
 
 > set type=a
 > ns1.bluehost.com
+```
+
+Network tracerouting.
+```
+tracert -h 5 www.certifiedhacker.com
 ```
 
 # Windows Applications
