@@ -108,6 +108,11 @@ recon-ng
 > run
 ```
 
+[osrframework](https://www.kali.org/tools/osrframework/): Use domainfy to check with the existing domains using words and nicknames.
+```
+domainfy -n [Domain Name] -t all
+```
+
 ## Windows
 
 Querying the DNS to obtain a domain name or IP address mapping or for any other specific DNS record.
