@@ -64,8 +64,6 @@ Footprinting a Target using Recon-ng.
 # Init recon-g console.
 recon-ng
 
-# The following commands are run under recon-ng console.
-
 > marketplace install all
 > modules search
 
@@ -95,6 +93,18 @@ recon-ng
 > options set FILENAME /home/attacker/Desktop/results.html
 > options set CREATOR [your name]
 > options set CUSTOMER Certifiedhacker Networks
+> run
+
+# Exit and start new workspace
+> workspaces create reconnaissance
+> modules load recon/domains-contacts/whois_pocs
+> info command
+> options set SOURCE facebook.com
+> run
+
+> back
+> modules load recon/domains-hosts/hackertarget
+> options set SOURCE certifiedhacker.com
 > run
 ```
 
