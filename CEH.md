@@ -59,6 +59,43 @@ Network tracerouting.
 traceroute www.certifiedhacker.com
 ```
 
+[osrframework](https://www.kali.org/tools/osrframework/): Use domainfy to check with the existing domains using words and nicknames.
+```
+domainfy -n [Domain Name] -t all
+```
+
+[BillCipher](https://github.com/bahatiphill/BillCipher): Gather information such as DNS Lookup, Whois lookup, GeoIP Lookup, Subnet Lookup, Port Scanner, Page Links, Zone Transfer, HTTP Header, etc.
+```
+python3 billcipher.py
+```
+
+## Windows
+
+Querying the DNS to obtain a domain name or IP address mapping or for any other specific DNS record.
+```
+nslookup
+
+> set type=a
+> www.certifiedhacker.com
+
+> set type=cname
+> certifiedhacker.com
+
+> set type=a
+> ns1.bluehost.com
+```
+
+Network tracerouting.
+```
+tracert -h 5 www.certifiedhacker.com
+```
+
+# Network Scanning
+
+TBD
+
+# recon-ng
+
 [recon-ng](https://www.kali.org/tools/recon-ng/): Footprinting a Target using Recon-ng.
 - Ignore all errors when running the following commands.
 ```
@@ -109,36 +146,20 @@ recon-ng
 > run
 ```
 
-[osrframework](https://www.kali.org/tools/osrframework/): Use domainfy to check with the existing domains using words and nicknames.
-```
-domainfy -n [Domain Name] -t all
-```
+# nmap
 
-[BillCipher](https://github.com/bahatiphill/BillCipher): Gather information such as DNS Lookup, Whois lookup, GeoIP Lookup, Subnet Lookup, Port Scanner, Page Links, Zone Transfer, HTTP Header, etc.
-```
-python3 billcipher.py
-```
+## Check if the server is alive?
 
-## Windows
-
-Querying the DNS to obtain a domain name or IP address mapping or for any other specific DNS record.
-```
-nslookup
-
-> set type=a
-> www.certifiedhacker.com
-
-> set type=cname
-> certifiedhacker.com
-
-> set type=a
-> ns1.bluehost.com
-```
-
-Network tracerouting.
-```
-tracert -h 5 www.certifiedhacker.com
-```
+| Command | Note |
+|--|--|
+| `nmap -sn -PR [target IP address]` | ARP ping scan |
+| `nmap -sn -PU [target IP address]` | UDP ping scan |
+| `nmap -sn -PE [Target Range of IP Addresses]` | ICMP ECHO ping scan |
+| `nmap -sn -PP [target IP address]` | ICMP timestamp ping |
+| `nmap -sn -PM [target IP address]` | ICMP Address Mask Ping Scan |
+| `nmap -sn -PS [target IP address]` | TCP SYN Ping Scan |
+| `nmap -sn -PA [target IP address]` | TCP ACK Ping Scan |
+| `nmap -sn -PO [target IP address]` | IP Protocol Ping Scan |
 
 # Windows Applications
 
