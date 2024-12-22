@@ -14,6 +14,7 @@
 | URL | Note |
 |--|--|
 | http://www.certifiedhacker.com | Target website for hacking practice. |
+| https://osintframework.com/ | Lists various OSINT tools arranged by category |
 | https://www.netcraft.com | Extract the company’s domains and sub-domains. |
 | https://search.censys.io/?q= | Gather target OS information through passive footprinting. |
 | https://centralops.net | Investigate domains and IP addresses, DNS records, traceroute, nslookup, whois searches, etc. |
@@ -111,6 +112,11 @@ recon-ng
 [osrframework](https://www.kali.org/tools/osrframework/): Use domainfy to check with the existing domains using words and nicknames.
 ```
 domainfy -n [Domain Name] -t all
+```
+
+[BillCipher](https://github.com/bahatiphill/BillCipher): Gather information such as DNS Lookup, Whois lookup, GeoIP Lookup, Subnet Lookup, Port Scanner, Page Links, Zone Transfer, HTTP Header, etc.
+```
+python3 billcipher.py
 ```
 
 ## Windows
