@@ -165,5 +165,6 @@ recon-ng
 
 | URL | Note |
 |--|--|
+| https://angryip.org/ | Fast and friendly network scanner. |
 | https://www.httrack.com/ | Easy-to-use offline browser utility. |
 | https://github.com/ElevenPaths/FOCA | Find metadata and hidden information in the documents it scans. | 
