@@ -11,6 +11,7 @@
 
 # Useful Websites
 
+## General
 | URL | Note |
 |--|--|
 | http://www.certifiedhacker.com | Target website for hacking practice. |
@@ -18,6 +19,11 @@
 | https://www.exploit-db.com/ | CVE compliant archive of public exploits and corresponding vulnerable software. |
 | https://www.exploit-db.com/google-hacking-database | Google hacking samples. |
 | https://www.cve.org/ | Identify, define, and catalog publicly disclosed cybersecurity vulnerabilities. |
+
+## Information Gathering
+
+| URL | Note |
+|--|--|
 | https://www.netcraft.com | Extract the company’s domains and sub-domains. |
 | https://search.censys.io/?q= | Gather target OS information through passive footprinting. |
 | https://centralops.net | Investigate domains and IP addresses, DNS records, traceroute, nslookup, whois searches, etc. |
@@ -26,7 +32,7 @@
 | https://www.shodan.io/ | Search IoT devices. |
 | https://mattw.io/youtube-metadata/ | Collects singular details of a video, its uploader, playlist and its creator or channel. |
 
-# Information Gathering on Websites
+# Information Gathering
 
 ## Linux
 
@@ -166,6 +172,8 @@ recon-ng
 
 # Useful Applications
 
+## General
+
 | OS | URL | Note |
 |--|--|--|
 | Linux | [Parrot Security](https://parrotsec.org/) | OS for hackers. |
@@ -173,6 +181,11 @@ recon-ng
 | Cross Platform | [WireShark](https://www.wireshark.org/) | Network protocol analyzer. |
 | Cross Platform | [ZAP](https://www.zaproxy.org/) | Web App scanner. |
 | Cross Platform | [Burp Suite](https://portswigger.net/burp) | Web application security testing software. |
+
+## Information Gathering
+
+| OS | URL | Note |
+|--|--|--|
 | Cross Platform | [Angry IP Scanner](https://angryip.org/) | Fast and friendly network scanner. |
 | Cross Platform | [HTTracker Website Copier](https://www.httrack.com/) | Easy-to-use offline browser utility. |
 | Windows | [FOCA (Fingerprinting Organizations with Collected Archives)](https://github.com/ElevenPaths/FOCA) | Find metadata and hidden information in the documents it scans. | 
