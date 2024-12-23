@@ -99,7 +99,10 @@ tracert -h 5 www.certifiedhacker.com
 
 # Network Scanning
 
-TBD
+Port scaning.
+```
+sx arp 10.10.1.0/24
+```
 
 # recon-ng
 
@@ -159,14 +162,14 @@ recon-ng
 
 | Command | Note |
 |--|--|
-| `nmap -sn -PR [target IP address]` | ARP ping scan |
-| `nmap -sn -PU [target IP address]` | UDP ping scan |
-| `nmap -sn -PE [Target Range of IP Addresses]` | ICMP ECHO ping scan |
-| `nmap -sn -PP [target IP address]` | ICMP timestamp ping |
-| `nmap -sn -PM [target IP address]` | ICMP Address Mask Ping Scan |
-| `nmap -sn -PS [target IP address]` | TCP SYN Ping Scan |
-| `nmap -sn -PA [target IP address]` | TCP ACK Ping Scan |
-| `nmap -sn -PO [target IP address]` | IP Protocol Ping Scan |
+| `nmap -sn -PR 10.10.1.22` | ARP ping scan |
+| `nmap -sn -PU 10.10.1.22` | UDP ping scan |
+| `nmap -sn -PE 10.10.1.*` | ICMP ECHO ping scan |
+| `nmap -sn -PP 10.10.1.22` | ICMP timestamp ping |
+| `nmap -sn -PM 10.10.1.22` | ICMP Address Mask Ping Scan |
+| `nmap -sn -PS 10.10.1.22` | TCP SYN Ping Scan |
+| `nmap -sn -PA 10.10.1.22` | TCP ACK Ping Scan |
+| `nmap -sn -PO 10.10.1.22` | IP Protocol Ping Scan |
 
 # Useful Applications
 
