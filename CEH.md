@@ -113,6 +113,17 @@ cat arp.cache | sx tcp -p 1-65535 10.10.1.11
 cat arp.cache | sx udp --json -p 53 10.10.1.11
 ```
 
+hping3
+| Command | Note |
+|--|--|
+| `hping3 -A 10.10.1.22 -p 80 -c 5` | ACK scan (check open port) |
+| `hping3 -8 0-100 -S 10.10.1.22 -V` | SYN scan (find port + service) |
+| `hping3 -F -P -U 10.10.1.22 -p 80 -c 5` | FIN, PUSH, and URG scan (check open port) |
+| `hping3 --scan 0-100 -S 10.10.1.22` | TCP stealth scan (find port + service) |
+| `hping3 -1 10.10.1.22 -p 80 -c 5` | ICMP ping scan (check open port) |
+| `hping3 -1 10.10.1.0/24 --rand-dest -I eth0` | Entire subnet scan for live host |
+| `hping3 -2 10.10.1.22 -p 80 -c 5` | UDP scan |
+
 # recon-ng
 
 [recon-ng](https://www.kali.org/tools/recon-ng/): Footprinting a Target using Recon-ng.
