@@ -109,7 +109,7 @@ sx arp 10.10.1.0/24 --json | tee arp.cache
 # List all open ports
 cat arp.cache | sx tcp -p 1-65535 10.10.1.11
 
-# UDP scan (do not return any code -> open)
+# UDP scan (do not return any code -> port is open)
 cat arp.cache | sx udp --json -p 53 10.10.1.11
 ```
 
@@ -180,6 +180,28 @@ recon-ng
 | `nmap -sn -PA 10.10.1.22` | TCP ACK Ping Scan |
 | `nmap -sn -PO 10.10.1.22` | IP Protocol Ping Scan |
 
+## Discover open ports/services
+
+| Command | Note |
+|--|--|
+| `nmap -sV 10.10.1.22` | Find open ports and the version of services. |
+| `nmap -sT -v 10.10.1.22` | TCP connect/full open scan |
+| `nmap -sS -v 10.10.1.22` | Stealth scan/TCP half-open scan |
+| `nmap -sX -v 10.10.1.22` | Xmas scan (have open/filtered ports -> firewall is on) |
+| `nmap -sM -v 10.10.1.22` | TCP Maimon scan (have open/filtered ports -> firewall is on) |
+| `nmap -sA -v 10.10.1.22` | ACK flag probe scan (have filtered ports -> stateful firewall is on) |
+| `nmap -sU -v 10.10.1.22` | UDP scan (no response -> port is open) |
+| `nmap -sN -T4 -A -v 10.10.1.9` | Null scan |
+| `nmap -sI -v 10.10.1.22` | IDLE/IPID Header Scan |
+| `nmap -sY -v 10.10.1.22` | SCTP INIT Scan (INIT+ACK -> port is open) |
+| `nmap -sZ -v 10.10.1.22` | SCTP COOKIE ECHO Scan (no response -> port is open) |
+
+## You should not use them against target networks without permission!
+
+| Command | Note |
+|--|--|
+| `nmap -A 10.10.1.*` | Aggressive scan. |
+
 # Useful Applications
 
 ## General
@@ -188,14 +210,15 @@ recon-ng
 |--|--|--|
 | Linux | [Parrot Security](https://parrotsec.org/) | OS for hackers. |
 | Linux | [Kali Linux](https://www.kali.org/) | OS for hackers. |
-| Cross Platform | [WireShark](https://www.wireshark.org/) | Network protocol analyzer. |
-| Cross Platform | [ZAP](https://www.zaproxy.org/) | Web App scanner. |
-| Cross Platform | [Burp Suite](https://portswigger.net/burp) | Web application security testing software. |
+| Multi-Platform | [WireShark](https://www.wireshark.org/) | Network protocol analyzer. |
+| Multi-Platform | [ZAP](https://www.zaproxy.org/) | Web App scanner. |
+| Multi-Platform | [Burp Suite](https://portswigger.net/burp) | Web application security testing software. |
+| Multi-Platform | [zenmap](https://nmap.org/zenmap/) | Official Nmap Security Scanner GUI. |
 
 ## Information Gathering
 
 | OS | URL | Note |
 |--|--|--|
-| Cross Platform | [Angry IP Scanner](https://angryip.org/) | Fast and friendly network scanner. |
-| Cross Platform | [HTTracker Website Copier](https://www.httrack.com/) | Easy-to-use offline browser utility. |
+| Multi-Platform | [Angry IP Scanner](https://angryip.org/) | Fast and friendly network scanner. |
+| Multi-Platform | [HTTracker Website Copier](https://www.httrack.com/) | Easy-to-use offline browser utility. |
 | Windows | [FOCA (Fingerprinting Organizations with Collected Archives)](https://github.com/ElevenPaths/FOCA) | Find metadata and hidden information in the documents it scans. | 
