@@ -15,6 +15,9 @@
 |--|--|
 | http://www.certifiedhacker.com | Target website for hacking practice. |
 | https://osintframework.com/ | Lists various OSINT tools arranged by category |
+| https://www.exploit-db.com/ | CVE compliant archive of public exploits and corresponding vulnerable software. |
+| https://www.exploit-db.com/google-hacking-database | Google hacking samples. |
+| https://www.cve.org/ | Identify, define, and catalog publicly disclosed cybersecurity vulnerabilities. |
 | https://www.netcraft.com | Extract the company’s domains and sub-domains. |
 | https://search.censys.io/?q= | Gather target OS information through passive footprinting. |
 | https://centralops.net | Investigate domains and IP addresses, DNS records, traceroute, nslookup, whois searches, etc. |
