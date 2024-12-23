@@ -164,10 +164,13 @@ recon-ng
 | `nmap -sn -PA [target IP address]` | TCP ACK Ping Scan |
 | `nmap -sn -PO [target IP address]` | IP Protocol Ping Scan |
 
-# Windows Applications
+# Useful Applications
 
-| URL | Note |
-|--|--|
-| https://angryip.org/ | Fast and friendly network scanner. |
-| https://www.httrack.com/ | Easy-to-use offline browser utility. |
-| https://github.com/ElevenPaths/FOCA | Find metadata and hidden information in the documents it scans. | 
+| OS | URL | Note |
+|--|--|--|
+| Cross Platform | [WireShark](https://www.wireshark.org/) | Network protocol analyzer. |
+| Cross Platform | [ZAP](https://www.zaproxy.org/) | Web App scanner. |
+| Cross Platform | [Burp Suite](https://portswigger.net/burp) | Web application security testing software. |
+| Cross Platform | [Angry IP Scanner](https://angryip.org/) | Fast and friendly network scanner. |
+| Cross Platform | [HTTracker Website Copier](https://www.httrack.com/) | Easy-to-use offline browser utility. |
+| Windows | [FOCA (Fingerprinting Organizations with Collected Archives)](https://github.com/ElevenPaths/FOCA) | Find metadata and hidden information in the documents it scans. | 
