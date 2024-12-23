@@ -68,7 +68,7 @@ traceroute www.certifiedhacker.com
 
 [osrframework](https://www.kali.org/tools/osrframework/): Use domainfy to check with the existing domains using words and nicknames.
 ```
-domainfy -n [Domain Name] -t all
+domainfy -n www.certifiedhacker.com -t all
 ```
 
 [BillCipher](https://github.com/bahatiphill/BillCipher): Gather information such as DNS Lookup, Whois lookup, GeoIP Lookup, Subnet Lookup, Port Scanner, Page Links, Zone Transfer, HTTP Header, etc.
@@ -99,9 +99,18 @@ tracert -h 5 www.certifiedhacker.com
 
 # Network Scanning
 
-Port scaning.
+## Linux
+
+sx scan command.
 ```
-sx arp 10.10.1.0/24
+# Create ARP cache
+sx arp 10.10.1.0/24 --json | tee arp.cache
+
+# List all open ports
+cat arp.cache | sx tcp -p 1-65535 10.10.1.11
+
+# UDP scan (do not return any code -> open)
+cat arp.cache | sx udp --json -p 53 10.10.1.11
 ```
 
 # recon-ng
