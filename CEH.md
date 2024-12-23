@@ -168,6 +168,8 @@ recon-ng
 
 | OS | URL | Note |
 |--|--|--|
+| Linux | [Parrot Security](https://parrotsec.org/) | OS for hackers. |
+| Linux | [Kali Linux](https://www.kali.org/) | OS for hackers. |
 | Cross Platform | [WireShark](https://www.wireshark.org/) | Network protocol analyzer. |
 | Cross Platform | [ZAP](https://www.zaproxy.org/) | Web App scanner. |
 | Cross Platform | [Burp Suite](https://portswigger.net/burp) | Web application security testing software. |
