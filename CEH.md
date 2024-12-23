@@ -43,7 +43,6 @@ theHarvester -d microsoft.com -l 200 -b baidu
 
 [photon.py](https://www.kali.org/tools/photon/): A fast and flexible crawler designed for open source intelligence (OSINT).
 ```
-python3 photon.py -u http://www.certifiedhacker.com
 python3 photon.py -u http://www.certifiedhacker.com -l 3 -t 200 --wayback
 ```
 
@@ -54,7 +53,6 @@ python3 grecon.py
 
 [cewl](https://www.kali.org/tools/cewl/): Collect word list for password crackers.
 ```
-cewl -d 2 -m 5 https://www.certifiedhacker.com
 cewl -w wordlist.txt -d 2 -m 5 https://www.certifiedhacker.com
 ```
 [dnsrecon.py](https://github.com/darkoperator/dnsrecon): Reverse DNS operation is performed to obtain the domain name of a given IP address.
