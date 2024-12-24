@@ -113,7 +113,15 @@ cat arp.cache | sx tcp -p 1-65535 10.10.1.11
 cat arp.cache | sx udp --json -p 53 10.10.1.11
 ```
 
-hping3
+unicornscan: Perform OS discovery on the target system.
+```
+unicornscan 10.10.1.22 -Iv
+```
+
+# hping3
+
+## Network Scan
+
 | Command | Note |
 |--|--|
 | `hping3 -A 10.10.1.22 -p 80 -c 5` | ACK scan (check open port) |
@@ -124,10 +132,13 @@ hping3
 | `hping3 -1 10.10.1.0/24 --rand-dest -I eth0` | Entire subnet scan for live host |
 | `hping3 -2 10.10.1.22 -p 80 -c 5` | UDP scan |
 
-unicornscan: Perform OS discovery on the target system.
-```
-unicornscan 10.10.1.22 -Iv
-```
+## Create Custom UDP and TCP Packets to Evade the IDS/Firewall
+
+| Command | Note |
+|--|--|
+| `hping3 10.10.1.11 --udp --rand-source --data 500` | Send UDP packets with random source mode and fixed packet body size. |
+| `hping3 -S 10.10.1.11 -p 80 -c 5` | Send TCP SYN request. |
+| `hping3 10.10.1.11 --flood` | Performs TCP flooding. |
 
 # recon-ng
 
