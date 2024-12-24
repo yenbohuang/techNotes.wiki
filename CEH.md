@@ -124,6 +124,11 @@ hping3
 | `hping3 -1 10.10.1.0/24 --rand-dest -I eth0` | Entire subnet scan for live host |
 | `hping3 -2 10.10.1.22 -p 80 -c 5` | UDP scan |
 
+unicornscan: Perform OS discovery on the target system.
+```
+unicornscan 10.10.1.22 -Iv
+```
+
 # recon-ng
 
 [recon-ng](https://www.kali.org/tools/recon-ng/): Footprinting a Target using Recon-ng.
@@ -206,6 +211,23 @@ recon-ng
 | `nmap -sI -v 10.10.1.22` | IDLE/IPID Header Scan |
 | `nmap -sY -v 10.10.1.22` | SCTP INIT Scan (INIT+ACK -> port is open) |
 | `nmap -sZ -v 10.10.1.22` | SCTP COOKIE ECHO Scan (no response -> port is open) |
+
+## OS Discovery
+
+| Command | Note |
+|--|--|
+| `nmap -O 10.10.1.22` | OS discovery |
+| `nmap --script smb-os-discovery.nse 10.10.1.22` | Determine the OS, computer name, domain, workgroup, and current time over the SMB protocol. |
+
+## Scanning Behind IDS/Firewall
+
+| Command | Note |
+|--|--|
+| `nmap -f 10.10.1.22` | Split the IP packet into tiny fragment packets. |
+| `nmap -g 80 10.10.1.11` | Source port manipulation. |
+| `nmap -mtu 8 10.10.1.11` | Specifies the number of MTU. |
+| `nmap -D RND:10 10.10.1.11` | Decoy scan. |
+| `nmap -sT -Pn --spoof-mac 0 10.10.1.11` | MAC address spoofing. |
 
 ## You should not use them against target networks without permission!
 
