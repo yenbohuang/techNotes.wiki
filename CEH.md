@@ -144,19 +144,30 @@ unicornscan 10.10.1.22 -Iv
 
 [recon-ng](https://www.kali.org/tools/recon-ng/): Footprinting a Target using Recon-ng.
 - Ignore all errors when running the following commands.
+
+## Initialize `recon-ng`
+
 ```
-# Init recon-g console.
 recon-ng
+marketplace install all
+```
 
-> marketplace install all
-> modules search
+## General Commands
 
-> workspaces create CEH
-> workspaces list
+| Command | Note |
+|--|--|
+| `modules search` | Displays all the modules available in recon-ng. |
+| `workspaces` | Displays the commands related to the workspaces. |
+| `workspaces create CEH` | Create workspace. |
+| `workspaces list` | Displays a list of workspaces. |
+| `workspaces select CEH` | Use existing workspace. |
+| `db insert domains` | Add target domain to DB. |
+| `show domains` | Show added domains in DB. |
 
-> db insert domains
-> show domains
+## Run Modules
 
+Harvest the hosts by brute force.
+```
 > modules load brute
 > modules load recon/domains-hosts/brute_hosts
 > run
