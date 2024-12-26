@@ -160,47 +160,57 @@ marketplace install all
 | `workspaces` | Displays the commands related to the workspaces. |
 | `workspaces create CEH` | Create workspace. |
 | `workspaces list` | Displays a list of workspaces. |
-| `workspaces select CEH` | Use existing workspace. |
+| `workspaces load CEH` | Use existing workspace. |
 | `db insert domains` | Add target domain to DB. |
 | `show domains` | Show added domains in DB. |
+| `show hosts` | Displays all the hosts that are harvested. |
+| `back` | Exit workspace and go back to the attributes terminal. |
+| `info command` | View the options required to run this module. |
 
 ## Run Modules
 
 Harvest the hosts by brute force.
 ```
-> modules load brute
-> modules load recon/domains-hosts/brute_hosts
-> run
+modules load brute
+modules load recon/domains-hosts/brute_hosts
+run
+```
 
-> back
-> modules load recon/domains-hosts/bing_domain_web
-> run
+Resolve hosts using the Bing module:
+```
+modules load recon/domains-hosts/bing_domain_web
+run
+```
 
-> back
-> modules load reverse_resolve
-> modules load recon/hosts-hosts/reverse_resolve
-> run
-> show hosts
+Perform a reverse lookup for each IP address
+```
+modules load reverse_resolve
+modules load recon/hosts-hosts/reverse_resolve
+run
+```
 
-> back
-> modules load reporting
-> modules load reporting/html
-> options set FILENAME /home/attacker/Desktop/results.html
-> options set CREATOR [your name]
-> options set CUSTOMER Certifiedhacker Networks
-> run
+Prepare a report containing all the hosts:
+```
+modules load reporting
+modules load reporting/html
+options set FILENAME /home/attacker/Desktop/results.html
+options set CREATOR [your name]
+options set CUSTOMER Certifiedhacker Networks
+run
+```
 
-# Exit and start new workspace
-> workspaces create reconnaissance
-> modules load recon/domains-contacts/whois_pocs
-> info command
-> options set SOURCE facebook.com
-> run
+Uses the ARIN Whois RWS to harvest POC data from Whois queries for the given domain.
+```
+modules load recon/domains-contacts/whois_pocs
+options set SOURCE facebook.com
+run
+```
 
-> back
-> modules load recon/domains-hosts/hackertarget
-> options set SOURCE certifiedhacker.com
-> run
+To extract a list of subdomains and IP addresses associated with the target URL:
+```
+modules load recon/domains-hosts/hackertarget
+options set SOURCE certifiedhacker.com
+run
 ```
 
 # nmap
