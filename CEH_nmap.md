@@ -1,6 +1,6 @@
 nmap: https://nmap.org/
 
-zenmap: https://nmap.org/zenmap/
+zenmap (Official nmap Security Scanner GUI): https://nmap.org/zenmap/
 
 # Check if the server is alive?
 
