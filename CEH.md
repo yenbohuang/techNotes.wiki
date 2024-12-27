@@ -73,9 +73,9 @@ nslookup
 
 | Command | Note |
 |--|--|
-| `unicornscan 10.10.1.22 -Iv` | unicornscan: Perform OS discovery on the target system. |
+| `unicornscan 10.10.1.22 -Iv` | [unicornscan](https://www.kali.org/tools/unicornscan/): Perform OS discovery on the target system. |
 
-sx scan command.
+[sx](https://github.com/v-byte-cpu/sx) scan command.
 ```
 # Create ARP cache
 sx arp 10.10.1.0/24 --json | tee arp.cache
@@ -91,7 +91,6 @@ cat arp.cache | sx udp --json -p 53 10.10.1.11
 
 ## Windows
 
-OS commands:
 | Command | Note |
 |--|--|
 | `nbtstat -a 10.10.1.11` | Displaying the NetBIOS name table of a remote computer. |
@@ -102,7 +101,7 @@ OS commands:
 
 | Command | Note |
 |--|--|
-| `snmp-check 10.10.1.22` | snmp-check: Listing sensitive information such as System information and User accounts. |
+| `snmp-check 10.10.1.22` | [snmp-check](https://www.kali.org/tools/snmpcheck/): Listing sensitive information such as System information and User accounts. |
 
 # Tools with a lot of features and deserved a standalone page
 
@@ -124,7 +123,6 @@ OS commands:
 | Multi-Platform | [WireShark](https://www.wireshark.org/) | Network protocol analyzer. |
 | Multi-Platform | [ZAP](https://www.zaproxy.org/) | Web App scanner. |
 | Multi-Platform | [Burp Suite](https://portswigger.net/burp) | Web application security testing software. |
-| Multi-Platform | [zenmap](https://nmap.org/zenmap/) | Official Nmap Security Scanner GUI. |
 
 ## Information Gathering
 
