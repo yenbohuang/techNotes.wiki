@@ -129,6 +129,13 @@ OS commands:
 | `nbtstat -c` | Displaying the contents of the NetBIOS name cache, the table of NetBIOS names, and their resolved IP addresses. |
 | `net use` | Connection status, shared folder/drive and network information. |
 
+## Linux
+
+`snmp-check`: Listing sensitive information such as System information and User accounts.
+```
+snmp-check 10.10.1.22
+```
+
 # hping3
 
 ## Network Scan
@@ -279,6 +286,7 @@ run
 | `nmap -sV -v --script nbstat.nse 10.10.1.22` | Detects the service versions by NetBIOS enumeration. |
 | `nmap -sU -p 137 --script nbstat.nse 10.10.1.22` | NetBIOS enumeration by UDP scan. |
 
+
 ## You should not use them against target networks without permission!
 
 | Command | Note |
@@ -362,3 +370,9 @@ run
 | Multi-Platform | [Angry IP Scanner](https://angryip.org/) | Fast and friendly network scanner. |
 | Multi-Platform | [HTTracker Website Copier](https://www.httrack.com/) | Easy-to-use offline browser utility. |
 | Windows | [FOCA (Fingerprinting Organizations with Collected Archives)](https://github.com/ElevenPaths/FOCA) | Find metadata and hidden information in the documents it scans. | 
+
+## Enumeration
+
+| OS | URL | Note |
+|--|--|--|
+| Multi-Platform | [SoftPerfect Network Scanner](https://www.softperfect.com/products/networkscanner/) | Ping computers, scan ports, discover shared folders, and retrieve practically any information about network devices via WMI, SNMP, HTTP, SSH, and PowerShell. |
