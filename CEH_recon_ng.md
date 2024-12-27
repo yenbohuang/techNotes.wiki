@@ -1,4 +1,4 @@
-recon-ng: https://www.kali.org/tools/recon-ng/)
+recon-ng: https://www.kali.org/tools/recon-ng/
 
 Footprinting a Target using Recon-ng.
 - Ignore all errors when running the following commands.
