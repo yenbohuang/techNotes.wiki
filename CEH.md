@@ -36,47 +36,22 @@
 
 ## Linux
 
-[theHarvester](https://www.kali.org/tools/theharvester/): Gathers names, emails, IPs, subdomains, and URLs by using multiple public resources.
-```
-theHarvester -d microsoft.com -l 200 -b baidu
-```
-
-[photon.py](https://www.kali.org/tools/photon/): A fast and flexible crawler designed for open source intelligence (OSINT).
-```
-python3 photon.py -u http://www.certifiedhacker.com -l 3 -t 200 --wayback
-```
-
-[grecon.py](https://github.com/TebbaaX/GRecon): Automates the process of Google Based Recon AKA Google Dorking.
-```
-python3 grecon.py
-```
-
-[cewl](https://www.kali.org/tools/cewl/): Collect word list for password crackers.
-```
-cewl -w wordlist.txt -d 2 -m 5 https://www.certifiedhacker.com
-```
-[dnsrecon.py](https://github.com/darkoperator/dnsrecon): Reverse DNS operation is performed to obtain the domain name of a given IP address.
-
-```
-./dnsrecon.py -r 162.241.216.0-162.241.216.255
-```
-
-Network tracerouting.
-```
-traceroute www.certifiedhacker.com
-```
-
-[osrframework](https://www.kali.org/tools/osrframework/): Use domainfy to check with the existing domains using words and nicknames.
-```
-domainfy -n www.certifiedhacker.com -t all
-```
-
-[BillCipher](https://github.com/bahatiphill/BillCipher): Gather information such as DNS Lookup, Whois lookup, GeoIP Lookup, Subnet Lookup, Port Scanner, Page Links, Zone Transfer, HTTP Header, etc.
-```
-python3 billcipher.py
-```
+| Command | Note |
+|--|--|
+| `theHarvester -d microsoft.com -l 200 -b baidu` | [theHarvester](https://www.kali.org/tools/theharvester/): Gathers names, emails, IPs, subdomains, and URLs by using multiple public resources. |
+| `python3 photon.py -u http://www.certifiedhacker.com -l 3 -t 200 --wayback` | [photon.py](https://www.kali.org/tools/photon/): A fast and flexible crawler designed for open source intelligence (OSINT).|
+| `python3 grecon.py` | [grecon.py](https://github.com/TebbaaX/GRecon): Automates the process of Google Based Recon AKA Google Dorking. |
+| `cewl -w wordlist.txt -d 2 -m 5 https://www.certifiedhacker.com` | [cewl](https://www.kali.org/tools/cewl/): Collect word list for password crackers. |
+| `./dnsrecon.py -r 162.241.216.0-162.241.216.255` | [dnsrecon.py](https://github.com/darkoperator/dnsrecon): Reverse DNS operation is performed to obtain the domain name of a given IP address. |
+| `traceroute www.certifiedhacker.com` | Network tracerouting. |
+| `domainfy -n www.certifiedhacker.com -t all` | [osrframework](https://www.kali.org/tools/osrframework/): Use domainfy to check with the existing domains using words and nicknames. |
+| `python3 billcipher.py` | [BillCipher](https://github.com/bahatiphill/BillCipher): Gather information such as DNS Lookup, Whois lookup, GeoIP Lookup, Subnet Lookup, Port Scanner, Page Links, Zone Transfer, HTTP Header, etc. |
 
 ## Windows
+
+| Command | Note |
+|--|--|
+| `tracert -h 5 www.certifiedhacker.com` | Network tracerouting. |
 
 Querying the DNS to obtain a domain name or IP address mapping or for any other specific DNS record.
 ```
@@ -92,14 +67,13 @@ nslookup
 > ns1.bluehost.com
 ```
 
-Network tracerouting.
-```
-tracert -h 5 www.certifiedhacker.com
-```
-
 # Network Scanning
 
 ## Linux
+
+| Command | Note |
+|--|--|
+| `unicornscan 10.10.1.22 -Iv` | unicornscan: Perform OS discovery on the target system. |
 
 sx scan command.
 ```
@@ -111,11 +85,6 @@ cat arp.cache | sx tcp -p 1-65535 10.10.1.11
 
 # UDP scan (do not return any code -> port is open)
 cat arp.cache | sx udp --json -p 53 10.10.1.11
-```
-
-unicornscan: Perform OS discovery on the target system.
-```
-unicornscan 10.10.1.22 -Iv
 ```
 
 # Enumeration
@@ -131,10 +100,18 @@ OS commands:
 
 ## Linux
 
-`snmp-check`: Listing sensitive information such as System information and User accounts.
-```
-snmp-check 10.10.1.22
-```
+| Command | Note |
+|--|--|
+| `snmp-check 10.10.1.22` | snmp-check: Listing sensitive information such as System information and User accounts. |
+
+# Tools with a lot of features and deserved a standalone page
+
+| Name | Child Page |
+|--|--|
+| hping3 | [[CEH_hping3]] |
+| recon-ng | [[CEH_recon-ng]] |
+| nmap | [[CEH_nmap]] |
+| Metasploit | [[CEH_Metasploit]] |
 
 # hping3
 
