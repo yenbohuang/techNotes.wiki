@@ -118,6 +118,17 @@ unicornscan: Perform OS discovery on the target system.
 unicornscan 10.10.1.22 -Iv
 ```
 
+# Enumeration
+
+## Windows
+
+OS commands:
+| Command | Note |
+|--|--|
+| `nbtstat -a 10.10.1.11` | Displaying the NetBIOS name table of a remote computer. |
+| `nbtstat -c` | Displaying the contents of the NetBIOS name cache, the table of NetBIOS names, and their resolved IP addresses. |
+| `net use` | Connection status, shared folder/drive and network information. |
+
 # hping3
 
 ## Network Scan
