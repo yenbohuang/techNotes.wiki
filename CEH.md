@@ -272,6 +272,13 @@ run
 | `nmap -D RND:10 10.10.1.11` | Decoy scan. |
 | `nmap -sT -Pn --spoof-mac 0 10.10.1.11` | MAC address spoofing. |
 
+## Enumeration
+
+| Command | Note |
+|--|--|
+| `nmap -sV -v --script nbstat.nse 10.10.1.22` | Detects the service versions by NetBIOS enumeration. |
+| `nmap -sU -p 137 --script nbstat.nse 10.10.1.22` | NetBIOS enumeration by UDP scan. |
+
 ## You should not use them against target networks without permission!
 
 | Command | Note |
