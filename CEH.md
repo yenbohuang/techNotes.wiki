@@ -156,4 +156,4 @@ python3
 | OS | URL | Note |
 |--|--|--|
 | Multi-Platform | [SoftPerfect Network Scanner](https://www.softperfect.com/products/networkscanner/) | Ping computers, scan ports, discover shared folders, and retrieve practically any information about network devices via WMI, SNMP, HTTP, SSH, and PowerShell. |
-| Windows | [ADExplorer](https://learn.microsoft.com/zh-tw/sysinternals/downloads/adexplorer): Advanced Active Directory (AD) viewer and editor. |
+| Windows | [ADExplorer](https://learn.microsoft.com/zh-tw/sysinternals/downloads/adexplorer) | Advanced Active Directory (AD) viewer and editor. |
