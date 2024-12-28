@@ -104,6 +104,21 @@ cat arp.cache | sx udp --json -p 53 10.10.1.11
 | `snmp-check 10.10.1.22` | [snmp-check](https://www.kali.org/tools/snmpcheck/): Listing sensitive information such as System information and User accounts. |
 | `snmpwalk -v2c -c public 10.10.1.22` | [snmpwalk](http://www.net-snmp.org/docs/man/snmpwalk.html): Display SNMP information (OIDs, server information, user credentials, etc.) |
 
+Enumerate LDAP by Python [ldap3](https://pypi.org/project/ldap3/):
+```python
+python3
+>>> import ldap3
+>>> server=ldap3.Server('10.10.1.22', get_info=ldap3.ALL,port=389)
+>>> connection=ldap3.Connection(server)
+>>> connection.bind()
+>>> server.info
+>>> connection.search(search_base='DC=CEH,DC=com', search_filter='(&(objectclass=*))', search_scope='SUBTREE', attributes='*')
+>>> connection.entries
+>>> connection.search(search_base='DC=CEH,DC=com', search_filter='(&(objectclass=person))', search_scope='SUBTREE', attributes='userpassword')
+>>> connection.entries
+>>> exit()
+```
+
 # Tools with a lot of features and deserved a standalone page
 
 | Name | Child Page |
