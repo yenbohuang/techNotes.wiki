@@ -52,8 +52,12 @@ zenmap (Official nmap Security Scanner GUI): https://nmap.org/zenmap/
 
 | Command | Note |
 |--|--|
-| `nmap -sV -v --script nbstat.nse 10.10.1.22` | Detects the service versions by NetBIOS enumeration. |
-| `nmap -sU -p 137 --script nbstat.nse 10.10.1.22` | NetBIOS enumeration by UDP scan. |
+| `nmap -sV -v --script=nbstat.nse 10.10.1.22` | Service versions/opened ports by NetBIOS enumeration. |
+| `nmap -sU -p 137 --script=nbstat.nse 10.10.1.22` | NetBIOS enumeration by UDP scan. |
+| `nmap -sU -p 161 --script=snmp-sysdescr 10.10.1.22` | SNMP server type and operating system details. |
+| `nmap -sU -p 161 --script=snmp-processes 10.10.1.22` | Running SNMP processes along with the associated ports. |
+| `nmap -sU -p 161 --script=snmp-win32-software 10.10.1.22` | All running applications. |
+| `nmap -sU -p 161 --script=snmp-interfaces 10.10.1.22` | Operating system, network interfaces, and applications. |
 
 # You should not use them against target networks without permission!
 
