@@ -102,6 +102,7 @@ cat arp.cache | sx udp --json -p 53 10.10.1.11
 | Command | Note |
 |--|--|
 | `snmp-check 10.10.1.22` | [snmp-check](https://www.kali.org/tools/snmpcheck/): Listing sensitive information such as System information and User accounts. |
+| `snmpwalk -v2c -c public 10.10.1.22` | [snmpwalk](http://www.net-snmp.org/docs/man/snmpwalk.html): Display SNMP information (OIDs, server information, user credentials, etc.) |
 
 # Tools with a lot of features and deserved a standalone page
 
