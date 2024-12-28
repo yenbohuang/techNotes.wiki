@@ -103,6 +103,9 @@ cat arp.cache | sx udp --json -p 53 10.10.1.11
 |--|--|
 | `snmp-check 10.10.1.22` | [snmp-check](https://www.kali.org/tools/snmpcheck/): Listing sensitive information such as System information and User accounts. |
 | `snmpwalk -v2c -c public 10.10.1.22` | [snmpwalk](http://www.net-snmp.org/docs/man/snmpwalk.html): Display SNMP information (OIDs, server information, user credentials, etc.) |
+| `ldapsearch -h 10.10.1.22 -x -s base namingcontexts` | LDAP naming contexts. |
+| `ldapsearch -h 10.10.1.22 -x -b "DC=CEH,DC=com"` | More information about LDAP primary domain. |
+| `ldapsearch -x -h 10.10.1.22 -b "DC=CEH,DC=com" "objectclass=*"` | All LDAP objects. |
 
 Enumerate LDAP by Python [ldap3](https://pypi.org/project/ldap3/):
 ```python
