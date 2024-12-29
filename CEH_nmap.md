@@ -61,6 +61,9 @@ zenmap (Official nmap Security Scanner GUI): https://nmap.org/zenmap/
 | `nmap -sU -p 389 10.10.1.22` | Check LDAP port number 389. |
 | `nmap -p 389 --script ldap-brute --script-args ldap.base='"cn=users,dc=CEH,dc=com"' 10.10.1.22` | Brute-force LDAP authentication and displays usernames. |
 | `nmap -p 2049 10.10.1.19` | Check NFS on Windows. |
+| `nmap --script=broadcast-dns-service-discovery certifiedhacker.com` | All the available DNS services. |
+| `nmap -T4 -p 53 --script dns-brute certifiedhacker.com` | All the subdomains. |
+| `nmap --script dns-srv-enum --script-args "dns-srv-enum.domain='certifiedhacker.com'"` | Common service (SRV) records. |
 
 # You should not use them against target networks without permission!
 
