@@ -59,7 +59,8 @@ zenmap (Official nmap Security Scanner GUI): https://nmap.org/zenmap/
 | `nmap -sU -p 161 --script=snmp-win32-software 10.10.1.22` | All running applications. |
 | `nmap -sU -p 161 --script=snmp-interfaces 10.10.1.22` | Operating system, network interfaces, and applications. |
 | `nmap -sU -p 389 10.10.1.22` | Check LDAP port number 389. |
-| `nmap -p 389 --script ldap-brute --script-args ldap.base='"cn=users,dc=CEH,dc=com"' 10.10.1.22` | brute-force LDAP authentication and displays usernames. |
+| `nmap -p 389 --script ldap-brute --script-args ldap.base='"cn=users,dc=CEH,dc=com"' 10.10.1.22` | Brute-force LDAP authentication and displays usernames. |
+| `nmap -p 2049 10.10.1.19` | Check NFS on Windows. |
 
 # You should not use them against target networks without permission!
 
