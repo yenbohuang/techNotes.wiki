@@ -97,6 +97,14 @@ cat arp.cache | sx udp --json -p 53 10.10.1.11
 | `nbtstat -c` | Displaying the contents of the NetBIOS name cache, the table of NetBIOS names, and their resolved IP addresses. |
 | `net use` | Connection status, shared folder/drive and network information. |
 
+DBS zone transfer:
+```
+nslookup
+>> set querytype=soa
+>> certifiedhacker.com
+>> ls -d ns1.bluehost.com
+```
+
 ## Linux
 
 | Command | Note |
@@ -106,6 +114,9 @@ cat arp.cache | sx udp --json -p 53 10.10.1.11
 | `ldapsearch -h 10.10.1.22 -x -s base namingcontexts` | LDAP naming contexts. |
 | `ldapsearch -h 10.10.1.22 -x -b "DC=CEH,DC=com"` | More information about LDAP primary domain. |
 | `ldapsearch -x -h 10.10.1.22 -b "DC=CEH,DC=com" "objectclass=*"` | All LDAP objects. |
+| `echo "10.10.1.19" >> Target.txt; ./superenum` | [SuperEnum](https://github.com/p4pentest/SuperEnum): Enumerate NFS (taking roughly 15 - 20 minutes). Enter IP List filename with path -> Target.txt |
+| `python3 rpc-scan.py 10.10.1.19 --rpc` | [RPCScan](https://github.com/hegusung/RPCScan): Enumerate NFS. |
+| `./dnsrecon.py -d www.certifiedhacker.com` | [DNSRecon](https://github.com/darkoperator/dnsrecon): Enumerate DNS records. |
 
 Enumerate LDAP by Python [ldap3](https://pypi.org/project/ldap3/):
 ```python
@@ -120,6 +131,12 @@ python3
 >>> connection.search(search_base='DC=CEH,DC=com', search_filter='(&(objectclass=person))', search_scope='SUBTREE', attributes='userpassword')
 >>> connection.entries
 >>> exit()
+```
+
+DNS zone transfer:
+```
+dig ns www.certifiedhacker.com
+dig @ns1.bluehost.com www.certifiedhacker.com axfr
 ```
 
 # Tools with a lot of features and deserved a standalone page
