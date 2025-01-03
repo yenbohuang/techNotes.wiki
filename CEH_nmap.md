@@ -50,23 +50,23 @@ zenmap (Official nmap Security Scanner GUI): https://nmap.org/zenmap/
 
 # Enumeration
 
-| Command | Note |
-|--|--|
-| `nmap -sV -v --script=nbstat.nse 10.10.1.22` | Service versions/opened ports by NetBIOS enumeration. |
-| `nmap -sU -p 137 --script=nbstat.nse 10.10.1.22` | NetBIOS enumeration by UDP scan. |
-| `nmap -sU -p 161 --script=snmp-sysdescr 10.10.1.22` | SNMP server type and operating system details. |
-| `nmap -sU -p 161 --script=snmp-processes 10.10.1.22` | Running SNMP processes along with the associated ports. |
-| `nmap -sU -p 161 --script=snmp-win32-software 10.10.1.22` | All running applications. |
-| `nmap -sU -p 161 --script=snmp-interfaces 10.10.1.22` | Operating system, network interfaces, and applications. |
-| `nmap -sU -p 389 10.10.1.22` | Check LDAP port number 389. |
-| `nmap -p 389 --script ldap-brute --script-args ldap.base='"cn=users,dc=CEH,dc=com"' 10.10.1.22` | Brute-force LDAP authentication and displays usernames. |
-| `nmap -p 2049 10.10.1.19` | Check NFS on Windows. |
-| `nmap --script=broadcast-dns-service-discovery certifiedhacker.com` | All the available DNS services. |
-| `nmap -T4 -p 53 --script dns-brute certifiedhacker.com` | All the subdomains. |
-| `nmap --script dns-srv-enum --script-args "dns-srv-enum.domain='certifiedhacker.com'"` | Common service (SRV) records. |
-| `nmap -p 25 --script=smtp-enum-users 10.10.1.19` | All possible mail users. |
-| `nmap -p 25 --script=smtp-open-relay 10.10.1.19` | Open SMTP relays. |
-| `nmap -p 25 --script=smtp-commands 10.10.1.19` | Supported SMTP commands. |
+| Command | Service | Note |
+|--|--|--|
+| `nmap -sV -v --script=nbstat.nse 10.10.1.22` | NetBIOS | Service versions/opened ports by NetBIOS enumeration. |
+| `nmap -sU -p 137 --script=nbstat.nse 10.10.1.22` | NetBIOS | NetBIOS enumeration by UDP scan. |
+| `nmap -sU -p 161 --script=snmp-sysdescr 10.10.1.22` | SNMP | SNMP server type and operating system details. |
+| `nmap -sU -p 161 --script=snmp-processes 10.10.1.22` | SNMP | Running SNMP processes along with the associated ports. |
+| `nmap -sU -p 161 --script=snmp-win32-software 10.10.1.22` | SNMP | All running applications. |
+| `nmap -sU -p 161 --script=snmp-interfaces 10.10.1.22` | SNMP | Operating system, network interfaces, and applications. |
+| `nmap -sU -p 389 10.10.1.22` | LDAP | Check LDAP port number 389. |
+| `nmap -p 389 --script ldap-brute --script-args ldap.base='"cn=users,dc=CEH,dc=com"' 10.10.1.22` | LDAP | Brute-force LDAP authentication and displays usernames. |
+| `nmap -p 2049 10.10.1.19` | NFS | Check NFS on Windows. |
+| `nmap --script=broadcast-dns-service-discovery certifiedhacker.com` | DNS | All the available DNS services. |
+| `nmap -T4 -p 53 --script dns-brute certifiedhacker.com` | DNS | All the subdomains. |
+| `nmap --script dns-srv-enum --script-args "dns-srv-enum.domain='certifiedhacker.com'"` | DNS | Common service (SRV) records. |
+| `nmap -p 25 --script=smtp-enum-users 10.10.1.19` | SMTP | All possible mail users. |
+| `nmap -p 25 --script=smtp-open-relay 10.10.1.19` | SMTP | Open SMTP relays. |
+| `nmap -p 25 --script=smtp-commands 10.10.1.19` | SMTP | Supported SMTP commands. |
 
 # You should not use them against target networks without permission!
 
