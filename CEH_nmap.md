@@ -67,9 +67,13 @@ zenmap (Official nmap Security Scanner GUI): https://nmap.org/zenmap/
 | `nmap -p 25 --script=smtp-enum-users 10.10.1.19` | SMTP | All possible mail users. |
 | `nmap -p 25 --script=smtp-open-relay 10.10.1.19` | SMTP | Open SMTP relays. |
 | `nmap -p 25 --script=smtp-commands 10.10.1.19` | SMTP | Supported SMTP commands. |
+| `nmap -p 21 10.10.1.19` | FTP | Detect FTP server. |
 
 # You should not use them against target networks without permission!
 
-| Command | Note |
-|--|--|
-| `nmap -A 10.10.1.*` | Aggressive scan. |
+| Command | Service | Note |
+|--|--|--|
+| `nmap -A 10.10.1.*` || Aggressive scan. |
+| `nmap -T4 -A 10.10.1.19` || Open ports, services & versions. (by aggressive scan) |
+| `nmap -p 21 -A 10.10.1.19` | FTP | FTP with traceroute information (by aggressive scan) |
+| `nmap -p 445 -A 10.10.1.19` | SMB | SMB information (by aggressive scan) |
