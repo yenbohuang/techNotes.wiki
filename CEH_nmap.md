@@ -64,6 +64,9 @@ zenmap (Official nmap Security Scanner GUI): https://nmap.org/zenmap/
 | `nmap --script=broadcast-dns-service-discovery certifiedhacker.com` | All the available DNS services. |
 | `nmap -T4 -p 53 --script dns-brute certifiedhacker.com` | All the subdomains. |
 | `nmap --script dns-srv-enum --script-args "dns-srv-enum.domain='certifiedhacker.com'"` | Common service (SRV) records. |
+| `nmap -p 25 --script=smtp-enum-users 10.10.1.19` | All possible mail users. |
+| `nmap -p 25 --script=smtp-open-relay 10.10.1.19` | Open SMTP relays. |
+| `nmap -p 25 --script=smtp-commands 10.10.1.19` | Supported SMTP commands. |
 
 # You should not use them against target networks without permission!
 
