@@ -117,6 +117,12 @@ nslookup
 | `echo "10.10.1.19" >> Target.txt; ./superenum` | [SuperEnum](https://github.com/p4pentest/SuperEnum): Enumerate NFS (taking roughly 15 - 20 minutes). Enter IP List filename with path -> Target.txt |
 | `python3 rpc-scan.py 10.10.1.19 --rpc` | [RPCScan](https://github.com/hegusung/RPCScan): Enumerate NFS. |
 | `./dnsrecon.py -d www.certifiedhacker.com` | [DNSRecon](https://github.com/darkoperator/dnsrecon): Enumerate DNS records. |
+| `enum4linux -u <user> -p <password> -n 10.10.1.22` | [enum4linux](https://www.kali.org/tools/enum4linux/): NetBIOS information. |
+| `enum4linux -u <user> -p <password> -U 10.10.1.22` | [enum4linux](https://www.kali.org/tools/enum4linux/): User list. |
+| `enum4linux -u <user> -p <password> -o 10.10.1.22` | [enum4linux](https://www.kali.org/tools/enum4linux/): OS information. |
+| `enum4linux -u <user> -p <password> -P 10.10.1.22` | [enum4linux](https://www.kali.org/tools/enum4linux/): Password policy information. |
+| `enum4linux -u <user> -p <password> -G 10.10.1.22` | [enum4linux](https://www.kali.org/tools/enum4linux/): Group and member list. |
+| `enum4linux -u <user> -p <password> -S 10.10.1.22` | [enum4linux](https://www.kali.org/tools/enum4linux/): Share policy information. |
 
 Enumerate LDAP by Python [ldap3](https://pypi.org/project/ldap3/):
 ```python
