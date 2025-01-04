@@ -183,3 +183,9 @@ dig @ns1.bluehost.com www.certifiedhacker.com axfr
 |--|--|--|
 | Multi-Platform | [SoftPerfect Network Scanner](https://www.softperfect.com/products/networkscanner/) | Ping computers, scan ports, discover shared folders, and retrieve practically any information about network devices via WMI, SNMP, HTTP, SSH, and PowerShell. |
 | Windows | [ADExplorer](https://learn.microsoft.com/zh-tw/sysinternals/downloads/adexplorer) | Advanced Active Directory (AD) viewer and editor. |
+
+## Vulnerability Analysis
+
+| OS | URL | Note |
+|--|--|--|
+| Linux | [Greenbone OpenVAS](https://www.openvas.org/) | Full-featured vulnerability scanner. |
