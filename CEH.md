@@ -19,6 +19,9 @@
 | https://www.exploit-db.com/ | CVE compliant archive of public exploits and corresponding vulnerable software. |
 | https://www.exploit-db.com/google-hacking-database | Google hacking samples. |
 | https://www.cve.org/ | Identify, define, and catalog publicly disclosed cybersecurity vulnerabilities. |
+| https://cwe.mitre.org/ | Community-developed list of common software and hardware weaknesses. |
+| https://nvd.nist.gov/ | Security checklist references, security-related software flaws, product names, and impact metrics. |
+| https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator | CVSS Calculator |
 
 ## Information Gathering
 
