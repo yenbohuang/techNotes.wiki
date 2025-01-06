@@ -148,6 +148,17 @@ dig ns www.certifiedhacker.com
 dig @ns1.bluehost.com www.certifiedhacker.com axfr
 ```
 
+# Vulnerability Analysis
+
+## Linux
+
+[nikto](https://github.com/sullo/nikto): web server scanner
+```
+nikto -h https://www.certifiedhacker.com -Tuning x
+nikto -h https://www.certifiedhacker.com -Cgidirs all
+nikto -h https://www.certifiedhacker.com -o Nikto_Scan_Results -F txt
+```
+
 # Tools with a lot of features and deserved a standalone page
 
 | Name | Child Page |
