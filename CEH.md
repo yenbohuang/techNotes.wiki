@@ -218,3 +218,9 @@ john hash.txt
 | OS | URL | Note |
 |--|--|--|
 | Linux | [Greenbone OpenVAS](https://www.openvas.org/) | Full-featured vulnerability scanner. |
+
+## System Hacking
+
+| OS | URL | Note |
+|--|--|--|
+| Windows | [l0phtcrack](https://gitlab.com/l0phtcrack/l0phtcrack) | Audit passwords and recover applications. |
