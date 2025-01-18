@@ -163,6 +163,10 @@ nikto -h https://www.certifiedhacker.com -o Nikto_Scan_Results -F txt
 
 ## Linux
 
+| Command | Note |
+|--|--|
+| `nc -nvlp 4444` | Listen on port 4444. |
+
 - https://www.kali.org/tools/responder/
 - https://github.com/openwall/john
 
