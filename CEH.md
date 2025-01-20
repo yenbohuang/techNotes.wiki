@@ -37,7 +37,10 @@
 
 # Using iLab
 
-- Start up Apache httpd
+## Parrot Security VM
+
+- We need to start Apache httpd for sharing/downloading/running malicious files on Windows:
+
 ```bash
 mkdir /var/www/html/share
 chmod -R 755 /var/www/html/share
@@ -45,9 +48,12 @@ chown -R www-data:www-data /var/www/html/share
 cp /home/attacker/Desktop/Test.exe /var/www/html/share
 service apache2 start
 ```
-- Connecting Windows 11 shared folder
+
+- We need to connect Windows 11 shared folder for malicious tools provided by CEH:
   - Top menu bar -> `Places` -> `Desktop` -> `Network`.
-  - The `Network` window appears; press `Ctrl+L`. The `Location` field appears; type `smb://10.10.1.11` and press Enter to access Windows 11 shared folders.
+  - Press `Ctrl+L`.
+  - `Location` bar -> `smb://10.10.1.11` (the IP address for Windows 11 VM).
+  - Enter Windows username/password.
 
 # Information Gathering
 
