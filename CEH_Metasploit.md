@@ -29,7 +29,7 @@ db_import Test
 | `back` | Revert to msf commandline. |
 | `hosts -R` | Automatically set RHOSTS with the discovered hosts present in our database (imported from `nmap` report). |
 
-# Run Modules
+# Network Scanning
 
 SYN scan:
 ```bash
@@ -47,6 +47,8 @@ use auxiliary/scanner/portscan/tcp
 set RHOSTS 10.10.1.22
 run
 ```
+
+# Enumeration
 
 Check "Windows version" and "Samba versions on Linux"
 ```bash
