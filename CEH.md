@@ -42,14 +42,15 @@
 - We need to start Apache httpd for sharing/downloading/running malicious files on Windows:
 
 ```bash
+sudo su
 mkdir /var/www/html/share
 chmod -R 755 /var/www/html/share
 chown -R www-data:www-data /var/www/html/share
-cp /home/attacker/Desktop/Test.exe /var/www/html/share
+cp <malicious files> /var/www/html/share
 service apache2 start
 ```
 
-- We need to connect Windows 11 shared folder for malicious tools provided by CEH:
+- We need to connect Windows 11 shared folder for malicious tools provided by CEH training package:
   - Top menu bar -> `Places` -> `Desktop` -> `Network`.
   - Press `Ctrl+L`.
   - `Location` bar -> `smb://10.10.1.11` (the IP address for Windows 11 VM).
