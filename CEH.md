@@ -35,6 +35,20 @@
 | https://www.shodan.io/ | Search IoT devices. |
 | https://mattw.io/youtube-metadata/ | Collects singular details of a video, its uploader, playlist and its creator or channel. |
 
+# Using iLab
+
+- Start up Apache httpd
+```bash
+mkdir /var/www/html/share
+chmod -R 755 /var/www/html/share
+chown -R www-data:www-data /var/www/html/share
+cp /home/attacker/Desktop/Test.exe /var/www/html/share
+service apache2 start
+```
+- Connecting Windows 11 shared folder
+  - Top menu bar -> `Places` -> `Desktop` -> `Network`.
+  - The `Network` window appears; press `Ctrl+L`. The `Location` field appears; type `smb://10.10.1.11` and press Enter to access Windows 11 shared folders.
+
 # Information Gathering
 
 ## Linux
