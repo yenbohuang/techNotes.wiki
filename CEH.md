@@ -121,7 +121,7 @@ cat arp.cache | sx udp --json -p 53 10.10.1.11
 | `nbtstat -c` | Displaying the contents of the NetBIOS name cache, the table of NetBIOS names, and their resolved IP addresses. |
 | `net use` | Connection status, shared folder/drive and network information. |
 
-DBS zone transfer:
+DNS zone transfer:
 ```
 nslookup
 >> set querytype=soa
