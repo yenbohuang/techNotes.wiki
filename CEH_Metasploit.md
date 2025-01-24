@@ -265,4 +265,15 @@ wmic useraccount get name,sid
 
 # Reboot the target system
 wmic os where Primary='TRUE' reboot
+
+# Start/stop network service
+net stop
+net start
+
+# Turn off firewall service
+netsh advfirewall set currentprofile state off
+netsh advfirewall set allprofiles state off
+
+# Retrieve all log files
+findstr /E ".log" > log.txt
 ```
