@@ -249,4 +249,4 @@ john hash.txt
 | OS | URL | Note |
 |--|--|--|
 | Windows | [l0phtcrack](https://gitlab.com/l0phtcrack/l0phtcrack) | Audit passwords and recover applications. |
-| Linix | [armitage](https://www.kali.org/tools/armitage/) | Metasploit GUI tool. |
+| Linux | [armitage](https://www.kali.org/tools/armitage/) | Metasploit GUI tool. |
