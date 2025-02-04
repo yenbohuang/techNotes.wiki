@@ -249,4 +249,5 @@ john hash.txt
 | OS | URL | Note |
 |--|--|--|
 | Windows | [l0phtcrack](https://gitlab.com/l0phtcrack/l0phtcrack) | Audit passwords and recover applications. |
+| Windows \ [Power Spy](https://www.ematrixsoft.com/power-spy-software.php) | Secretly log all users on a PC while they are unaware. |
 | Linux | [armitage](https://www.kali.org/tools/armitage/) | Metasploit GUI tool. |
