@@ -225,18 +225,18 @@ john hash.txt
 
 ## Information Gathering
 
-| OS | URL | Note |
-|--|--|--|
-| Multi-Platform | [Angry IP Scanner](https://angryip.org/) | Fast and friendly network scanner. |
-| Multi-Platform | [HTTracker Website Copier](https://www.httrack.com/) | Easy-to-use offline browser utility. |
-| Windows | [FOCA (Fingerprinting Organizations with Collected Archives)](https://github.com/ElevenPaths/FOCA) | Find metadata and hidden information in the documents it scans. | 
+| OS | URL | Shared Drive | Note |
+|--|--|--|--|
+| Multi-Platform | [Angry IP Scanner](https://angryip.org/) | `Z:\CEHv12 Module 03 Scanning Networks\Ping Sweep Tools\Angry IP Scanner` | Fast and friendly network scanner. |
+| Multi-Platform | [HTTracker Website Copier](https://www.httrack.com/) | `Z:\CEHv12 Module 02 Footprinting and Reconnaissance\Website Mirroring Tools\HTTrack Web Site Copier` | Easy-to-use offline browser utility. |
+| Windows | [FOCA (Fingerprinting Organizations with Collected Archives)](https://github.com/ElevenPaths/FOCA) | `Z:\CEHv12 Module 02 Footprinting and Reconnaissance\Footprinting Tools\FOCA` | Find metadata and hidden information in the documents it scans. | 
 
 ## Enumeration
 
-| OS | URL | Note |
-|--|--|--|
-| Multi-Platform | [SoftPerfect Network Scanner](https://www.softperfect.com/products/networkscanner/) | Ping computers, scan ports, discover shared folders, and retrieve practically any information about network devices via WMI, SNMP, HTTP, SSH, and PowerShell. |
-| Windows | [ADExplorer](https://learn.microsoft.com/zh-tw/sysinternals/downloads/adexplorer) | Advanced Active Directory (AD) viewer and editor. |
+| OS | URL | Shared Drive | Note |
+|--|--|--|--|
+| Multi-Platform | [SoftPerfect Network Scanner](https://www.softperfect.com/products/networkscanner/) | `Z:\CEHv12 Module 04 Enumeration\SNMP Enumeration Tools\SoftPerfect Network Scanner` | Ping computers, scan ports, discover shared folders, and retrieve practically any information about network devices via WMI, SNMP, HTTP, SSH, and PowerShell. |
+| Windows | [ADExplorer](https://learn.microsoft.com/zh-tw/sysinternals/downloads/adexplorer) | `Z:\CEHv12 Module 04 Enumeration\LDAP Enumeration Tools\Active Directory Explorer` | Advanced Active Directory (AD) viewer and editor. |
 
 ## Vulnerability Analysis
 
@@ -246,8 +246,8 @@ john hash.txt
 
 ## System Hacking
 
-| OS | URL | Note |
-|--|--|--|
-| Windows | [l0phtcrack](https://gitlab.com/l0phtcrack/l0phtcrack) | Audit passwords and recover applications. |
-| Windows | [Power Spy](https://www.ematrixsoft.com/power-spy-software.php) | Secretly log all users on a PC while they are unaware. |
-| Linux | [armitage](https://www.kali.org/tools/armitage/) | Metasploit GUI tool. |
+| OS | URL | Shared Drive | Note |
+|--|--|--|--|
+| Windows | [l0phtcrack](https://gitlab.com/l0phtcrack/l0phtcrack) | `Z:\CEHv12 Module 06 System Hacking\Password Cracking Tools\L0phtCrack` | Audit passwords and recover applications. |
+| Windows | [Power Spy](https://www.ematrixsoft.com/power-spy-software.php) | `Z:\CEHv12 Module 06 System Hacking\Spyware\General Spyware\Power Spy` |Secretly log all users on a PC while they are unaware. |
+| Linux | [armitage](https://www.kali.org/tools/armitage/) | | Metasploit GUI tool. |
