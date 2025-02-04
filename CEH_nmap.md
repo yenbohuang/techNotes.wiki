@@ -71,9 +71,11 @@ zenmap (Official nmap Security Scanner GUI): https://nmap.org/zenmap/
 
 # You should not use them against target networks without permission!
 
+Enable aggressive scan by using `-A` option.
+
 | Command | Service | Note |
 |--|--|--|
 | `nmap -A 10.10.1.*` || Aggressive scan. |
-| `nmap -T4 -A 10.10.1.19` || Open ports, services & versions. (by aggressive scan) |
-| `nmap -p 21 -A 10.10.1.19` | FTP | FTP with traceroute information (by aggressive scan) |
-| `nmap -p 445 -A 10.10.1.19` | SMB | SMB information (by aggressive scan) |
+| `nmap -T4 -A 10.10.1.19` || Open ports, services & versions. |
+| `nmap -p 21 -A 10.10.1.19` | FTP | FTP with traceroute information. |
+| `nmap -p 445 -A 10.10.1.19` | SMB | SMB information. |
