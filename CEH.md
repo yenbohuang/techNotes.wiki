@@ -35,6 +35,12 @@
 | https://www.shodan.io/ | Search IoT devices. |
 | https://mattw.io/youtube-metadata/ | Collects singular details of a video, its uploader, playlist and its creator or channel. |
 
+## System Hacking
+
+| URL | Note |
+|--|--|
+| https://georgeom.net/StegOnline/upload | An image steganography tool that hides data inside images. |
+
 # Using iLab
 
 ## Parrot Security VM
