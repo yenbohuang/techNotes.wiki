@@ -269,4 +269,5 @@ backdoor.exe
 | Windows | [l0phtcrack](https://gitlab.com/l0phtcrack/l0phtcrack) | `Z:\CEHv12 Module 06 System Hacking\Password Cracking Tools\L0phtCrack` | Audit passwords and recover applications. |
 | Windows | [Power Spy](https://www.ematrixsoft.com/power-spy-software.php) | `Z:\CEHv12 Module 06 System Hacking\Spyware\General Spyware\Power Spy` |Secretly log all users on a PC while they are unaware. |
 | Windows | [Spytech SpyAgent](https://www.spytech-web.com/spyagent.shtml) | `Z:\CEHv12 Module 06 System Hacking\Spyware\General Spyware\Spytech SpyAgent` | Monitor everything users do on a computer in complete stealth mode. |
+| Windows | [SNOW](https://darkside.com.au/snow/) | ` E:\CEH-Tools\CEHv12 Module 06 System Hacking\Steganography Tools\Whitespace Steganography Tools\Snow` | Hide Data using White Space Steganography. |
 | Linux | [armitage](https://www.kali.org/tools/armitage/) | | Metasploit GUI tool. |
