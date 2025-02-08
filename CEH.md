@@ -207,6 +207,19 @@ sudo responder -I eth0
 john hash.txt
 ```
 
+## Windows
+
+Hide Files using NTFS Streams
+```
+# Hide "calc.exe" in "readme.txt"
+type c:\magic\calc.exe > c:\magic\readme.txt:calc.exe
+del c:\magic\calc.exe
+
+# Create a symbolic link to "calc.exe"
+mklink backdoor.exe readme.txt:calc.exe
+backdoor.exe
+```
+
 # Tools with a lot of features and deserved a standalone page
 
 | Name | Child Page |
