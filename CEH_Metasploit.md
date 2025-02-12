@@ -183,7 +183,6 @@ getuid
 
 ## Escalate Privileges using Privilege Escalation Tools and Exploit Client-Side Vulnerabilities
 
-Hacking by the following tools:
 - https://github.com/AlessandroZ/BeRoot
 - https://github.com/GhostPack/Seatbelt
 
@@ -334,6 +333,8 @@ exploit
 
 ## Escalate Privileges to Gather Hashdump using Mimikatz
 
+- https://github.com/ParrotSec/mimikatz
+
 ```bash
 # Follow "General step: Create reverse TCP backdoor" and deploy malicious file called "backdoor.exe".
 
@@ -377,6 +378,8 @@ upload /home/attacker/payload.exe
 ```
 
 ## Maintain Domain Persistence by Exploiting Active Directory Objects
+
+https://github.com/PowerShellEmpire/PowerTools
 
 ```bash
 # Follow "General step: Create reverse TCP backdoor" and deploy malicious file called "Exploit.exe".
