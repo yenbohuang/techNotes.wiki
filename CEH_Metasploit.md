@@ -1,4 +1,6 @@
-Metasploit: https://www.metasploit.com/
+Metasploit:
+- https://www.metasploit.com/
+- https://www.offsec.com/metasploit-unleashed/
 
 # Common Steps for Initialize Metasploit
 ```bash
