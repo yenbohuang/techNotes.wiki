@@ -247,6 +247,20 @@ sudo su
 ./covert_tcp -dest 10.10.1.9 -source 10.10.1.13 -source_port 8888 -dest_port 9999 -file /home/attacker/Desktop/Send/message.txt
 ```
 
+### Clear Linux Machine Logs using the BASH Shell
+
+| Command | Description |
+|--|--|
+| `export HISTSIZE=0` | Disable bash history. |
+| `history -c` | Clear the stored history |
+| `history -w` | Delete the history of the "current shell". |
+| `shred ~/.bash_history` | Shred the history file, making its content unreadable. |
+
+Clear logs in one line:
+```bash
+shred ~/.bash_history && cat /dev/null > ~/.bash_history && history -c && exit
+```
+
 ## Windows
 
 ### Hide Files using NTFS Streams
