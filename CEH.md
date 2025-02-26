@@ -249,7 +249,7 @@ sudo su
 
 ## Windows
 
-Hide Files using NTFS Streams
+### Hide Files using NTFS Streams
 ```
 # Hide "calc.exe" in "readme.txt"
 type c:\magic\calc.exe > c:\magic\readme.txt:calc.exe
@@ -260,7 +260,7 @@ mklink backdoor.exe readme.txt:calc.exe
 backdoor.exe
 ```
 
-Hide Data using White Space Steganography
+### Hide Data using White Space Steganography
 - https://darkside.com.au/snow/
 - ` E:\CEH-Tools\CEHv12 Module 06 System Hacking\Steganography Tools\Whitespace Steganography Tools\Snow`
 
@@ -269,6 +269,8 @@ snow -C -m "My swiss bank account number is 45656684512263" -p "magic" readme.tx
 snow -C -p "magic" readme2.txt
 ```
 
+### Clear Logs to Hide the Evidence of Compromise
+
 View, Enable, and Clear Audit Policies using Auditpol (Run as Administrator)
 
 | Command | Description |
@@ -276,6 +278,23 @@ View, Enable, and Clear Audit Policies using Auditpol (Run as Administrator)
 | `auditpol /get /category:*` | View all the audit policies. |
 | `auditpol /set /category:"system","account logon" /success:enable /failure:enable` | Enable the audit policies. |
 | `auditpol /clear /y` | Clear the audit policies. |
+
+Wipe out the logs of the target system (Run as administrator):
+```
+E:\CEH-Tools\CEHv12 Module 06 System Hacking\Covering Tracks Tools\Clear_Event_Viewer_Logs.bat\Clear_Event_Viewer_Logs.bat
+```
+
+Using `wevtutil`:
+
+| Command | Description |
+|--|--|
+| `wevtutil el` | Lists event log names. |
+| `wevtutil cl [log_name]` | Clear a specific event log (e.g., `system`, `application`, and `security`). |
+
+Securely delete data by overwriting it to prevent recovery. 
+```bat
+cipher /w:[Drive or Folder or File Location]
+```
 
 # Tools with a lot of features and deserved a standalone page
 
