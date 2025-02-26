@@ -310,6 +310,21 @@ Securely delete data by overwriting it to prevent recovery.
 cipher /w:[Drive or Folder or File Location]
 ```
 
+### Hiding Artifacts
+
+Hide/unhide file or folder:
+```bat
+attrib +h +s +r <folder or file>
+attrib -s -h -r <folder or file>
+```
+
+Hide user accounts:
+```bat
+net user <username> /add
+net user <username> /active:yes
+net user <username> /active:no
+```
+
 # Tools with a lot of features and deserved a standalone page
 
 | Name | Child Page |
