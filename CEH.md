@@ -375,4 +375,5 @@ net user <username> /active:no
 | Windows | [Power Spy](https://www.ematrixsoft.com/power-spy-software.php) | `Z:\CEHv12 Module 06 System Hacking\Spyware\General Spyware\Power Spy` |Secretly log all users on a PC while they are unaware. |
 | Windows | [Spytech SpyAgent](https://www.spytech-web.com/spyagent.shtml) | `Z:\CEHv12 Module 06 System Hacking\Spyware\General Spyware\Spytech SpyAgent` | Monitor everything users do on a computer in complete stealth mode. |
 | Windows | [OpenStego](https://www.openstego.com/) | ` E:\CEH-Tools\CEHv12 Module 06 System Hacking\Steganography Tools\Image Steganography Tools\OpenStego` | Image Steganography: hide information in image. |
+| Windows | [CCleaner](https://www.ccleaner.com/) | `E:\CEH-Tools\CEHv12 Module 06 System Hacking\Covering Tracks Tools\CCleaner` | System optimization, privacy, and cleaning tool. |
 | Linux | [armitage](https://www.kali.org/tools/armitage/) | | Metasploit GUI tool. |
