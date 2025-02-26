@@ -269,6 +269,14 @@ snow -C -m "My swiss bank account number is 45656684512263" -p "magic" readme.tx
 snow -C -p "magic" readme2.txt
 ```
 
+View, Enable, and Clear Audit Policies using Auditpol (Run as Administrator)
+
+| Command | Description |
+|--|--|
+| `auditpol /get /category:*` | View all the audit policies. |
+| `auditpol /set /category:"system","account logon" /success:enable /failure:enable` | Enable the audit policies. |
+| `auditpol /clear /y` | Clear the audit policies. |
+
 # Tools with a lot of features and deserved a standalone page
 
 | Name | Child Page |
