@@ -41,6 +41,13 @@
 |--|--|
 | https://georgeom.net/StegOnline/upload | An image steganography tool that hides data inside images. |
 
+## Malware Threats
+
+| URL | Note |
+|--|--|
+| https://www.virustotal.com | Analyse suspicious files, domains, IPs and URLs to detect malware and other breaches, automatically share them with the security community. |
+| https://www.hybrid-analysis.com | Free malware analysis service for the community that detects and analyzes unknown threats using a unique Hybrid Analysis technology. |
+
 # Using iLab
 
 ## Parrot Security VM
@@ -380,8 +387,24 @@ net user <username> /active:no
 
 ## Malware Threats
 
+### For bad guys
+
 | OS | URL | Shared Drive | Note |
 |--|--|--|--|
 | Windows || `E:\CEH-Tools\CEHv12 Module 07 Malware Threats\Trojans Types\Remote Access Trojans (RAT)\njRAT` | Gain Control over a Victim Machine using the njRAT RAT Trojan. |
 | Windows || `E:\CEH-Tools\CEHv12 Module 07 Malware Threats\Crypters\SwayzCryptor` | Hide a Trojan using SwayzCryptor and Make it Undetectable to Various Anti-Virus Programs. |
 | Windows || `Z:\CEHv12 Module 07 Malware Threats\Trojans Types\Remote Access Trojans (RAT)\Theef` | Create a Trojan Server using Theef RAT Trojan. |
+| Windows || `E:\CEH-Tools\CEHv12 Module 07 Malware Threats\Virus Maker\JPS Virus Maker` | Create a Virus using the JPS Virus Maker Tool and Infect the Target System. |
+
+### For good guys
+
+| OS | URL | Shared Drive | Note |
+|--|--|--|--|
+| Windows || `E:\CEH-Tools\CEHv12 Module 07 Malware Threats\Malware Analysis Tools\Static Malware Analysis Tools\String Searching Tools\BinText` | Extract embedded strings from executable files. |
+| Windows || `E:\CEH-Tools\CEHv12 Module 07 Malware Threats\Malware Analysis Tools\Static Malware Analysis Tools\Packaging and Obfuscation Tools\PEid` | Identify signatures associated with over 600 different packers and compilers. |
+| Windows/Linux || `E:\CEH-Tools\CEHv12 Module 07 Malware Threats\Malware Analysis Tools\Static Malware Analysis Tools\Packaging and Obfuscation Tools\DIE` | Detects a file’s compiler, linker, packer, etc. using a signature-based detection method. |
+| Windows || `E:\CEH-Tools\CEHv12 Module 07 Malware Threats\Malware Analysis Tools\Static Malware Analysis Tools\PE Extraction Tools\PE Explorer` | Open, view, and edit a variety of different 32-bit Windows executable file types. |
+| Windows || `E:\CEH-Tools\CEHv12 Module 07 Malware Threats\Malware Analysis Tools\Static Malware Analysis Tools\File Dependency Checking Tools\Dependency Walker` | Identify the file dependencies of an executable file. |
+| Windows | [IDA](https://hex-rays.com) | Preinstalled on Windows 11. | Decompiler. |
+| Windows || `E:\CEH-Tools\CEHv12 Module 07 Malware Threats\Malware Analysis Tools\Static Malware Analysis Tools\Disassembling and Debugging Tools\OllyDbg` | OllyDbg is a debugger that emphasizes binary code analysis. |
+| Windows || `E:\CEH-Tools\CEHv12 Module 07 Malware Threats\Malware Analysis Tools\Static Malware Analysis Tools\Disassembling and Debugging Tools\Ghidra` | Software reverse engineering (SRE) framework that includes a suite of full-featured, high-end software analysis tools that enable users to analyze compiled code on a variety of platforms including Windows, MacOS, and Linux. |
