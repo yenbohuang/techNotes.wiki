@@ -377,3 +377,11 @@ net user <username> /active:no
 | Windows | [OpenStego](https://www.openstego.com/) | ` E:\CEH-Tools\CEHv12 Module 06 System Hacking\Steganography Tools\Image Steganography Tools\OpenStego` | Image Steganography: hide information in image. |
 | Windows | [CCleaner](https://www.ccleaner.com/) | `E:\CEH-Tools\CEHv12 Module 06 System Hacking\Covering Tracks Tools\CCleaner` | System optimization, privacy, and cleaning tool. |
 | Linux | [armitage](https://www.kali.org/tools/armitage/) | | Metasploit GUI tool. |
+
+## Malware Threats
+
+| OS | URL | Shared Drive | Note |
+|--|--|--|--|
+| Windows || `E:\CEH-Tools\CEHv12 Module 07 Malware Threats\Trojans Types\Remote Access Trojans (RAT)\njRAT` | Gain Control over a Victim Machine using the njRAT RAT Trojan. |
+| Windows || `E:\CEH-Tools\CEHv12 Module 07 Malware Threats\Crypters\SwayzCryptor` | Hide a Trojan using SwayzCryptor and Make it Undetectable to Various Anti-Virus Programs. |
+| Windows || `Z:\CEHv12 Module 07 Malware Threats\Trojans Types\Remote Access Trojans (RAT)\Theef` | Create a Trojan Server using Theef RAT Trojan. |
