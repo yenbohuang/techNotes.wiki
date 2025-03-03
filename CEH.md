@@ -332,6 +332,15 @@ net user <username> /active:yes
 net user <username> /active:no
 ```
 
+# Sniffing
+
+## Linux
+
+| Command | Description |
+|--|--|
+| `macof -i eth0 -n 10` | Flooding the CAM table with random MAC addresses. |
+| `yersinia -I` | Yersinia is a network tool designed to take advantage of weaknesses in different network protocols such as DHCP. E.g., DHCP Starvation Attack: Press `F2 -> x -> 1`. |
+
 # Tools with a lot of features and deserved a standalone page
 
 | Name | Child Page |
