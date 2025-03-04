@@ -74,9 +74,10 @@ sudo ps -ef | grep hv
 Install the following packages
 ```bash
 sudo apt-get install linux-virtual linux-cloud-tools-virtual linux-tools-virtual
+sudo reboot
 ```
 
-Check if `hv-kvp-daemon` works?
+Check if `hv-kvp-daemon` works? If it fails, reinstall with the matching kernel version.
 ```
 # systemctl status hv-kvp-daemon
 × hv-kvp-daemon.service - Hyper-V KVP Protocol Daemon
