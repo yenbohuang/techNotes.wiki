@@ -340,6 +340,7 @@ net user <username> /active:no
 |--|--|
 | `macof -i eth0 -n 10` | Flooding the CAM table with random MAC addresses. |
 | `yersinia -I` | Yersinia is a network tool designed to take advantage of weaknesses in different network protocols such as DHCP. E.g., DHCP Starvation Attack: Press `F2 -> x -> 1`. |
+| `arpspoof -i eth0 -t <target> <host>` | Attackers use the `arpspoof` tool to obtain the ARP cache; then, the MAC address is replaced with that of an attacker’s system. Therefore, any traffic flowing from the victim to the gateway will be redirected to the attacker’s system. |
 
 # Tools with a lot of features and deserved a standalone page
 
