@@ -77,9 +77,9 @@ sudo apt-get install linux-virtual linux-cloud-tools-virtual linux-tools-virtual
 sudo reboot
 ```
 
-Check if `hv-kvp-daemon` works? If it fails, reinstall with the matching kernel version.
+Check if `hv-kvp-daemon` works? If it fails, reinstall with the matching kernel version and remove unmatching packages.
 ```
-# systemctl status hv-kvp-daemon
+# sudo systemctl status hv-kvp-daemon
 × hv-kvp-daemon.service - Hyper-V KVP Protocol Daemon
      Loaded: loaded (/usr/lib/systemd/system/hv-kvp-daemon.service; enabled; preset: enabled)
      Active: failed (Result: exit-code) since Tue 2025-03-04 14:56:30 CST; 17min ago
