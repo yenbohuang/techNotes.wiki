@@ -64,6 +64,7 @@ If none of them work:
 
 - https://docs.skillable.com/docs/best-practices-for-building-virtual-machines#hyper-v-integration-services
 - https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/reference/integration-services
+- https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/best-practices-for-running-linux-on-hyper-v
 
 Check if Hyper-V integration services is installed?
 ```bash
