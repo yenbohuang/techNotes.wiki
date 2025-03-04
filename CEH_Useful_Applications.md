@@ -73,6 +73,13 @@
 | Windows || `E:\CEH-Tools\CEHv12 Module 07 Malware Threats\Malware Analysis Tools\Dynamic Malware Analysis Tools\Device Drivers Monitoring Tools\DriverView` | The DriverView utility displays a list of all device drivers currently loaded on the system. |
 | Windows || `E:\CEH-Tools\CEHv12 Module 07 Malware Threats\Malware Analysis Tools\Dynamic Malware Analysis Tools\Device Drivers Monitoring Tools\Driver Reviver` | Driver Reviver provides an effective way of scanning your PC to identify out of date drivers. |
 | Windows || `Z:\CEHv12 Module 07 Malware Threats\Malware Analysis Tools\Dynamic Malware Analysis Tools\DNS Monitoring Tools\DNSQuerySniffer` | DNSQuerySniffer is a network sniffer utility that shows the DNS queries sent on your system. |
-| Windows | [Cain & Abel](https://en.wikipedia.org/wiki/Cain_and_Abel_(software)) | Preinstalled on Windows server 2019. | Password recovery tool that allows the recovery of passwords by sniffing the network and cracking encrypted passwords. The ARP poisoning feature of the Cain & Abel tool involves sending free spoofed ARPs to the network’s host victims. This spoofed ARP can make it easier to attack a middleman. |
 | Windows/Linux || `E:\CEH-Tools\CEHv12 Module 07 Malware Threats\Malware Analysis Tools\Static Malware Analysis Tools\Packaging and Obfuscation Tools\DIE` | Detects a file’s compiler, linker, packer, etc. using a signature-based detection method. |
 | Windows/Linux || `E:\CEH-Tools\CEHv12 Module 07 Malware Threats\Malware Analysis Tools\Static Malware Analysis Tools\Disassembling and Debugging Tools\Ghidra` | Software reverse engineering (SRE) framework that includes a suite of full-featured, high-end software analysis tools that enable users to analyze compiled code on a variety of platforms including Windows, MacOS, and Linux. |
+
+# Sniffing
+
+| OS | URL | Shared Drive | Note |
+|--|--|--|--|
+| Windows | [Cain & Abel](https://en.wikipedia.org/wiki/Cain_and_Abel_(software)) | Preinstalled on Windows server 2019. | Password recovery tool that allows the recovery of passwords by sniffing the network and cracking encrypted passwords. The ARP poisoning feature of the Cain & Abel tool involves sending free spoofed ARPs to the network’s host victims. This spoofed ARP can make it easier to attack a middleman. |
+| Windows | [TMAC (Technitium MAC Address Changer)](https://technitium.com/tmac/) | Preinstalled on Windows 11. | Perform MAC spoofing. |
+| Windows | [SMAC](https://smac-tool.com/) | Preinstalled on Windows 11. | Perform MAC spoofing. |
