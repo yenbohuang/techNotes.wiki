@@ -79,3 +79,9 @@ Enable aggressive scan by using `-A` option.
 | `nmap -T4 -A 10.10.1.19` || Open ports, services & versions. |
 | `nmap -p 21 -A 10.10.1.19` | FTP | FTP with traceroute information. |
 | `nmap -p 445 -A 10.10.1.19` | SMB | SMB information. |
+
+# Sniffing
+
+| Command | Service | Note |
+|--|--|--|
+| `nmap --script=sniffer-detect 10.10.1.19` || Check if the target system is in promiscuous mode. |
