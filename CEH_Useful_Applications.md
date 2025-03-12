@@ -83,3 +83,5 @@
 | Windows | [Cain & Abel](https://en.wikipedia.org/wiki/Cain_and_Abel_(software)) | Preinstalled on Windows server 2019. | Password recovery tool that allows the recovery of passwords by sniffing the network and cracking encrypted passwords. The ARP poisoning feature of the Cain & Abel tool involves sending free spoofed ARPs to the network’s host victims. This spoofed ARP can make it easier to attack a middleman. |
 | Windows | [TMAC (Technitium MAC Address Changer)](https://technitium.com/tmac/) | Preinstalled on Windows 11. | Perform MAC spoofing. |
 | Windows | [SMAC](https://smac-tool.com/) | Preinstalled on Windows 11. | Perform MAC spoofing. |
+| Windows | [omnipeek](https://www.liveaction.com/products/omnipeek/) | Download from website. | Provides real-time visibility and expert analysis of each part of the target network. |
+| Windows | [SteelCentral Packet Analyzer](https://www.riverbed.com/platform-demo/) | Download from website. | Provides a graphical console for high-speed packet analysis. |
