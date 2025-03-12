@@ -85,3 +85,4 @@
 | Windows | [SMAC](https://smac-tool.com/) | Preinstalled on Windows 11. | Perform MAC spoofing. |
 | Windows | [omnipeek](https://www.liveaction.com/products/omnipeek/) | Download from website. | Provides real-time visibility and expert analysis of each part of the target network. |
 | Windows | [SteelCentral Packet Analyzer](https://www.riverbed.com/platform-demo/) | Download from website. | Provides a graphical console for high-speed packet analysis. |
+| Windows | [Capsa Network Analyzer](https://www.colasoft.com/download/arp_flood_arp_spoofing_arp_poisoning_attack_solution_with_capsa.php) | Download from website. | Detecting ARP poisoning and ARP flooding attack and in locating attack source. |
