@@ -86,3 +86,9 @@
 | Windows | [omnipeek](https://www.liveaction.com/products/omnipeek/) | Download from website. | Provides real-time visibility and expert analysis of each part of the target network. |
 | Windows | [SteelCentral Packet Analyzer](https://www.riverbed.com/platform-demo/) | Download from website. | Provides a graphical console for high-speed packet analysis. |
 | Windows | [Capsa Network Analyzer](https://www.colasoft.com/download/arp_flood_arp_spoofing_arp_poisoning_attack_solution_with_capsa.php) | Download from website. | Detecting ARP poisoning and ARP flooding attack and in locating attack source. |
+
+# Social Engineering
+
+| OS | URL | Shared Drive | Note |
+|--|--|--|--|
+| Linux | [The Social-Engineer Toolkit (SET)](https://github.com/trustedsec/social-engineer-toolkit) | `/home/attacker/social-engineer-toolkit` | Although many kinds of attacks can be carried out using SET, it is also a must-have tool for penetration testers to check for vulnerabilities. |
