@@ -92,3 +92,4 @@
 | OS | URL | Shared Drive | Note |
 |--|--|--|--|
 | Linux | [The Social-Engineer Toolkit (SET)](https://github.com/trustedsec/social-engineer-toolkit) | `/home/attacker/social-engineer-toolkit` | Although many kinds of attacks can be carried out using SET, it is also a must-have tool for penetration testers to check for vulnerabilities. |
+| Windows | [Netcraft](https://www.netcraft.com/apps-extensions/browser-extension/) | Download from website. | The Netcraft Extension provides updated and extensive information about sites that users visit regularly; it also blocks dangerous sites. |
