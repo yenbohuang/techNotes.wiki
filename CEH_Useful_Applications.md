@@ -93,3 +93,10 @@
 |--|--|--|--|
 | Linux | [The Social-Engineer Toolkit (SET)](https://github.com/trustedsec/social-engineer-toolkit) | `/home/attacker/social-engineer-toolkit` | Although many kinds of attacks can be carried out using SET, it is also a must-have tool for penetration testers to check for vulnerabilities. |
 | Windows | [Netcraft](https://www.netcraft.com/apps-extensions/browser-extension/) | Download from website. | The Netcraft Extension provides updated and extensive information about sites that users visit regularly; it also blocks dangerous sites. |
+
+# Denial-of-Service
+
+| OS | URL | Shared Drive | Note |
+|--|--|--|--|
+| Windows | ?? | `E:\CEH-Tools\CEHv12 Module 10 Denial-of-Service\DoS and DDoS Attack Tools\High Orbit Ion Cannon (HOIC)` | Network stress and DoS/DDoS attack application. |
+| Windows | ?? | `E:\CEH-Tools\CEHv12 Module 10 Denial-of-Service\DoS and DDoS Attack Tools\Low Orbit Ion Cannon (LOIC)` | Network stress testing and DoS attack application. |
