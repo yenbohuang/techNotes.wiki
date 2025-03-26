@@ -101,3 +101,9 @@
 | Windows | ?? | `E:\CEH-Tools\CEHv12 Module 10 Denial-of-Service\DoS and DDoS Attack Tools\High Orbit Ion Cannon (HOIC)` | Network stress and DoS/DDoS attack application. |
 | Windows | ?? | `E:\CEH-Tools\CEHv12 Module 10 Denial-of-Service\DoS and DDoS Attack Tools\Low Orbit Ion Cannon (LOIC)` | Network stress testing and DoS attack application. |
 | Windows | ?? | `E:\CEH-Tools\CEHv12 Module 10 Denial-of-Service\DoS and DDoS Protection Tools\Anti DDoS Guardian` | Anti DDoS Guardian monitors each incoming and outgoing packet in Real-Time. |
+
+# Session Hijacking
+
+| OS | URL | Shared Drive | Note |
+|--|--|--|--|
+| Windows | ?? | `E:\CEH-Tools\CEHv12 Module 11 Session Hijacking\Hetty` | Perform MITM attack, manually create/edit requests, and replay proxied requests for HTTP clients and further intercept requests and responses for manual review. |
