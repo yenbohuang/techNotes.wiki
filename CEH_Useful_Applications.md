@@ -107,3 +107,11 @@
 | OS | URL | Shared Drive | Note |
 |--|--|--|--|
 | Windows | ?? | `E:\CEH-Tools\CEHv12 Module 11 Session Hijacking\Hetty` | Perform MITM attack, manually create/edit requests, and replay proxied requests for HTTP clients and further intercept requests and responses for manual review. |
+
+# Evading IDS, Firewalls, and Honeypots
+
+| OS | URL | Shared Drive | Note |
+|--|--|--|--|
+| Windows | ?? | `Z:\CEHv12 Module 12 Evading IDS, Firewalls, and Honeypots\Intrusion Detection Tools\Snort` | Perform protocol analysis and content searching/matching and is used to detect a variety of attacks and probes such as buffer overflows, stealth port scans, CGI attacks, SMB probes, and OS fingerprinting attempts. |
+| Windows | ?? | `E:\CEH-Tools\CEHv12 Module 12 Evading IDS, Firewalls, and Honeypots\Firewalls\ZoneAlarm FREE FIREWALL` | Free (not open sourced) firewall. |
+| Windows | ?? | `Z:\CEHv12 Module 12 Evading IDS, Firewalls, and Honeypots\Honeypot Tools\HoneyBOT` | Creates a safe environment to capture and interact with unsolicited traffic on a network. |
