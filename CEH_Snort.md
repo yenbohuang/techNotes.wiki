@@ -1,0 +1,1 @@
+- Install Snort at ` Z:\CEHv12 Module 12 Evading IDS, Firewalls, and Honeypots\Intrusion Detection Tools\Snort`
