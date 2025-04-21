@@ -91,3 +91,4 @@ Enable aggressive scan by using `-A` option.
 | Command | Service | Note |
 |--|--|--|
 | `nmap -sP 10.10.1.0/24` || Ping Sweep scan on the subnet to discover the live machines in the network. |
+| `nmap -sI 10.10.1.22 10.10.1.11` || Perform Zombie Scan and discover ports and services. |
