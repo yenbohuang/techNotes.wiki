@@ -415,4 +415,5 @@ bettercap -iface eth0
 | recon-ng | [[CEH_recon_ng]] |
 | nmap | [[CEH_nmap]] |
 | Metasploit | [[CEH_Metasploit]] |
+| Snort | [[CEH_Snort]] |
 | Useful Applications | [[CEH_Useful_Applications]] |
