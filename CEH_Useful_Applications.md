@@ -117,3 +117,9 @@
 | Windows | ?? | `Z:\CEHv12 Module 12 Evading IDS, Firewalls, and Honeypots\Honeypot Tools\HoneyBOT` | Creates a safe environment to capture and interact with unsolicited traffic on a network. |
 | Windows | ?? | `Z:\CEHv12 Module 12 Evading IDS, Firewalls, and Honeypots\HTTP Tunneling Tools\HTTPort` | `HTTPort` performs tunneling using one of two modes: SSL/CONNECT mode and a remote host.|
 | Windows | ?? | ` Z:\CEHv12 Module 12 Evading IDS, Firewalls, and Honeypots\HTTP Tunneling Tools\HTTHost` | `HTTPort` uses a special server software called `HTTHost`, which is installed outside the proxy-blocked network. It is a web server, and thus when HTTPort is tunneling, it sends a series of HTTP requests to the HTTHost. |
+
+# Hacking Web Servers
+
+| OS | URL | Shared Drive | Note |
+|--|--|--|--|
+| Windows || `E:\CEH-Tools\CEHv12 Module 13 Hacking Web Servers\Web Server Footprinting Tools\httprecon` | Performs banner-grabbing attacks, status code enumeration, and header ordering analysis on its target web server. Need admin permission. |

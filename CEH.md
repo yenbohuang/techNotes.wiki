@@ -415,6 +415,57 @@ bettercap -iface eth0
 | `net.sniff on` | Performing sniffing on the network. |
 | `set net.sniff.regexp '.*password=.+'` | Only consider the packets sent with a payload matching the given regular expression. |
 
+# Hacking Web Servers
+
+## Linux
+
+### Information Gathering using Ghost Eye
+
+```bash
+sudo su
+cd /home/attacker/ghost_eye
+pip3 install -r requirements.txt
+python3 ghost_eye.py
+```
+
+### Perform Web Server Reconnaissance using Skipfish
+
+- Start `Wamperserver64` (pre-installed) on Windows Server 2022.
+
+- Run `skipfish` on Parrot Security:
+
+```bash
+sudo su
+skipfish -o /home/attacker/test -S /usr/share/skipfish/dictionaries/complete.wl http://10.10.1.22:8080
+
+# Run for 5 minutes and exit by ctrl+c.
+# Check files under /home/attacker/test/
+```
+
+### Footprint a Web Server using Netcat and Telnet
+
+- By Netcat:
+
+```bash
+nc -vv www.moviescope.com 80
+
+# Press "enter" twice after typing this line.
+GET / HTTP/1.0
+
+# Netcat will perform the banner grabbing and gather information
+```
+
+- By Telnet:
+
+```bash
+telnet www.moviescope.com 80
+
+# Press "enter" twice after typing this line.
+GET / HTTP/1.0
+
+# Telnet will perform the banner grabbing and gather information.
+```
+
 # Tools with a lot of features and deserved a standalone page
 
 | Name | Child Page |
