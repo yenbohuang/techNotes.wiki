@@ -92,3 +92,12 @@ Enable aggressive scan by using `-A` option.
 |--|--|--|
 | `nmap -sP 10.10.1.0/24` || Ping Sweep scan on the subnet to discover the live machines in the network. |
 | `nmap -sI 10.10.1.22 10.10.1.11` || Perform Zombie Scan and discover ports and services. |
+
+# Hacking Web Servers
+
+| Command | Service | Note |
+|--|--|--|
+| `nmap -sV --script=http-enum www.goodshopping.com` || Enumerate the directories used by web servers and web applications. |
+| `nmap --script hostmap-bfk -script-args hostmap-bfk.prefix=hostmap- www.goodshopping.com` || Discover the hostnames that resolve the targeted domain. |
+| `nmap --script http-trace -d www.goodshopping.com` || detect a vulnerable server that uses the TRACE method by sending an HTTP TRACE request that shows if the method is enabled or not. |
+| `nmap -p80 --script http-waf-detect www.goodshopping.com` || Check whether Web Application Firewall is configured on the target host or domain. |

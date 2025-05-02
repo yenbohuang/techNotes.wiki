@@ -466,6 +466,23 @@ GET / HTTP/1.0
 # Telnet will perform the banner grabbing and gather information.
 ```
 
+### Uniscan Web Server Fingerprinting in Parrot Security
+
+HTML reports are generated under `/usr/share/uniscan/report`.
+
+| Command | Description |
+|--|--|
+| `uniscan -u http://10.10.1.22:8080/CEH -q` | Search for the directories of the web server. |
+| `uniscan -u http://10.10.1.22:8080/CEH -we` | Enable the file check (robots.txt and sitemap.xml file). |
+| `uniscan -u http://10.10.1.22:8080/CEH -d` | Performing dynamic tests, obtaining more information about email-IDs, Source code disclosures, and external hosts, web backdoors, dynamic tests. |
+
+### Crack FTP Credentials using a Dictionary Attack
+
+```bash
+# Copy "/home/attacker/Desktop/CEHv12 Module 13 Hacking Web Servers/Wordlists" to "Desktop/Wordlists".
+hydra -L /home/attacker/Desktop/Wordlists/Usernames.txt -P /home/attacker/Desktop/Wordlists/Passwords.txt ftp://10.10.1.11
+```
+
 # Tools with a lot of features and deserved a standalone page
 
 | Name | Child Page |
