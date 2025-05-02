@@ -482,6 +482,34 @@ HTML reports are generated under `/usr/share/uniscan/report`.
 # Copy "/home/attacker/Desktop/CEHv12 Module 13 Hacking Web Servers/Wordlists" to "Desktop/Wordlists".
 hydra -L /home/attacker/Desktop/Wordlists/Usernames.txt -P /home/attacker/Desktop/Wordlists/Passwords.txt ftp://10.10.1.11
 ```
+# Hacking Web Applications
+
+## Whois lookup
+
+| URL | Note |
+|--|--|
+| https://www.netcraft.com | Netcraft |
+| https://www.tamos.com | SmartWhois |
+| https://whois.domaintools.com | WHOIS Lookup |
+| http://www.sabsoft.com | Batch IP Converter |
+
+## DNS interrogation
+
+| URL | Note |
+|--|--|
+| https://github.com/darkoperator/dnsrecon | DNSRecon |
+| https://network-tools.com | DNS Records |
+| https://centralops.net | Domain Dossier |
+
+## Linux
+
+### Perform Web Application Reconnaissance using WhatWeb
+
+| Command | Description |
+|--|--|
+| `whatweb www.moviescope.com` | Website footprinting. |
+| `whatweb -v www.moviescope.com` | Verbosity scan. |
+| `whatweb --log-verbose=MovieScope_Report www.moviescope.com` | Export the results returned by WhatWeb as a text file. |
 
 # Tools with a lot of features and deserved a standalone page
 
