@@ -511,6 +511,40 @@ hydra -L /home/attacker/Desktop/Wordlists/Usernames.txt -P /home/attacker/Deskto
 | `whatweb -v www.moviescope.com` | Verbosity scan. |
 | `whatweb --log-verbose=MovieScope_Report www.moviescope.com` | Export the results returned by WhatWeb as a text file. |
 
+### Detect Load Balancers using Various Tools
+
+| Command | Description |
+|--|--|
+| `dig yahoo.com` | A single host resolves to multiple IP addresses, which possibly indicates that the host is using a load balancer. |
+| `lbd yahoo.com` | lbd (load balancing detector) detects if a given domain uses DNS and http load balancing via the Server: and Date: headers and the differences between server answers. |
+
+### Identify Web Server Directories using Various Tools
+
+Gobuster is a command-oriented tool used to brute-force URIs in websites, DNS subdomains, and names of the virtual hosts on the target server.
+
+```bash
+# copy wordlist file (used for directory brute-forcing) to Desktop
+cp /home/attacker/Desktop/CEHv12\ Module\ 14\ Hacking\ Web\ Applications/common.txt /home/attacker/Desktop/
+
+gobuster dir -u www.moviescope.com -w /home/attacker/Desktop/common.txt
+```
+
+Using `/hmoe/attacker/dirsearch/dirsearch.py`:
+
+| Command | Description |
+|--|--|
+| `python3 dirsearch.py -u http://www.moviescope.com` | Directory brute forcing. |
+| `python3 dirsearch.py -u http://www.moviescope.com -e aspx` | Lists all the files containing aspx extension. |
+| `python3 dirsearch.py -u http://www.moviescope.com -x 403` | Lists the directories from the target website excluding 403 status code. |
+
+Identify a clickjacking vulnerability using `ClickjackPoc`:
+
+```bash
+cd /home/attacker/ClickjackPoc/
+echo "http://www.moviescope.com" | tee domain.txt
+python3 clickJackPoc.py -f domain.txt
+```
+
 # Tools with a lot of features and deserved a standalone page
 
 | Name | Child Page |

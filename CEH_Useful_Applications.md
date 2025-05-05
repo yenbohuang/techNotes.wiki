@@ -123,3 +123,9 @@
 | OS | URL | Shared Drive | Note |
 |--|--|--|--|
 | Windows || `E:\CEH-Tools\CEHv12 Module 13 Hacking Web Servers\Web Server Footprinting Tools\httprecon` | Performs banner-grabbing attacks, status code enumeration, and header ordering analysis on its target web server. Need admin permission. |
+
+# Hacking Web Applications
+
+| OS | URL | Shared Drive | Note |
+|--|--|--|--|
+| Windows | Subgraph Vega | Preinstalled on Windows 11. | Discover vulnerabilities in the target web application. |
