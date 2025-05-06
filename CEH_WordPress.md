@@ -1,24 +1,26 @@
 # Hacking Web Applications
 
+## Get API Token
+
+TBD!!!!!!!!
+
 ## Perform Cross-site Request Forgery (CSRF) Attack
 
 `--enumerate vp`: specifies the enumeration of vulnerable plugins..
 
 ```bash
-wpscan --api-token [API Token from Step#26] --url http://10.10.1.22:8080/CEH --plugins-detection aggressive --enumerate vp
+wpscan --api-token [API Token] --url http://10.10.1.22:8080/CEH --plugins-detection aggressive --enumerate vp
 ```
 
-## Enumerate and Hack a Web Application using WPScan
+## Enumerate and Hack a Web Application using WPScan and Metasploit
 
 `--enumerate u`: specifies the enumeration of usernames.
 
 ```bash
+# Get account name
 wpscan --api-token [API Token] --url http://10.10.1.22:8080/CEH --enumerate u
-```
 
-## Enumerate and Hack a Web Application using Metasploit
-
-```bash
+# Guess password
 service postgresql start
 msfconsole
 
