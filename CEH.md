@@ -545,6 +545,29 @@ echo "http://www.moviescope.com" | tee domain.txt
 python3 clickJackPoc.py -f domain.txt
 ```
 
+### Identify XSS Vulnerabilities in Web Applications using PwnXSS
+
+```bash
+cd /home/attacker/PwnXSS
+python3 pwnxss.py -u http://testphp.vulnweb.com
+```
+
+### Perform Cross-site Request Forgery (CSRF) Attack
+
+`--enumerate vp`: specifies the enumeration of vulnerable plugins..
+
+```bash
+wpscan --api-token [API Token from Step#26] --url http://10.10.1.22:8080/CEH --plugins-detection aggressive --enumerate vp
+```
+
+### Enumerate and Hack a Web Application using WPScan
+
+`--enumerate u`: specifies the enumeration of usernames.
+
+```bash
+wpscan --api-token [API Token] --url http://10.10.1.22:8080/CEH --enumerate u
+```
+
 # Tools with a lot of features and deserved a standalone page
 
 | Name | Child Page |
