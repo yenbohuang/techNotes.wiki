@@ -552,6 +552,18 @@ cd /home/attacker/PwnXSS
 python3 pwnxss.py -u http://testphp.vulnweb.com
 ```
 
+## Windows
+
+| Command | Description |
+|--|--|
+| `whoami` | Displays the user, group, and privileges information for the user currently logged onto the Windows Server machine. |
+| `tasklist` | View the processes running on the machine. |
+| `Taskkill /PID <Process ID> /F` | Forcefully (`/F`) terminating the process. |
+| `net user` | List user accounts. |
+| `net user <account name>` | View user account information. |
+| `net user <account name> /Add` | Add a user account remotely. |
+| `net localgroup Administrators <account> /Add` | Granted admin privileges to the account. You can login by RDP without password. |
+
 # Tools with a lot of features and deserved a standalone page
 
 | Name | Child Page |

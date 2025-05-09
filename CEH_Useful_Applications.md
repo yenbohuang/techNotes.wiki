@@ -4,6 +4,7 @@
 |--|--|--|
 | Linux | [Parrot Security](https://parrotsec.org/) | OS for hackers. |
 | Linux | [Kali Linux](https://www.kali.org/) | OS for hackers. |
+| Windows | [DVWA](https://github.com/digininja/DVWA) | Damn Vulnerable Web Application (DVWA) is a PHP/MariaDB web application that is damn vulnerable. |
 | Multi-Platform | [WireShark](https://www.wireshark.org/) | Network protocol analyzer. |
 | Multi-Platform | [ZAP](https://www.zaproxy.org/) | Web App scanner. |
 | Multi-Platform | [Burp Suite](https://portswigger.net/burp) | Web application security testing software. |
