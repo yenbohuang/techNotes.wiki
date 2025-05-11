@@ -661,6 +661,29 @@ python3 dsss.py -u "http://www.moviescope.com/viewprofile.aspx?id=1" --cookie="[
 | `aircrack-ng '/home/attacker/Desktop/Sample Captures/WEPcrack-01.cap'`| Crack the WEP key. |
 | `aircrack-ng -a2 -b [Target BSSID] -w /home/attacker/Desktop/Wordlist/password.txt '/home/attacker/Desktop/Sample Captures/WPA2crack-01.cap'` | Crack WPA2 network. |
 
+# Hacking Mobile Platforms
+
+## Harvest Users' Credentials using the Social-Engineer Toolkit
+
+```bash
+cd /home/attacker/social-engineer-toolkit
+./setoolkit
+```
+
+## Launch a DoS Attack on a Target machine using Low Orbit Ion Cannon (LOIC) on the Android Mobile Platform
+
+- Launch `Cx File Explorer`.
+- Click `10.10.1.11` from the Network tab and navigate to `CEH-Tools --> CEHv12 Module 17 Hacking Mobile Platforms --> Android Hacking Tools --> Low Orbit Ion Cannon (LOIC)`.
+- Install `Low Orbit Ion Cannon LOIC_v1.3.apk`.
+
+## Exploit the Android Platform through Android Debug Bridge (ADB) using PhoneSploit
+
+```bash
+cd /home/attacker/PhoneSploit
+python3 -m pip install colorama
+python3 phonesploit.py
+```
+
 # Tools with a lot of features and deserved a standalone page
 
 | Name | Child Page |
