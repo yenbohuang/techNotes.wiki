@@ -652,6 +652,15 @@ python3 dsss.py
 python3 dsss.py -u "http://www.moviescope.com/viewprofile.aspx?id=1" --cookie="[cookie value]"
 ```
 
+# Hacking Wireless Networks
+
+## aircrack-ng
+
+| SQL | Description |
+|--|--|
+| `aircrack-ng '/home/attacker/Desktop/Sample Captures/WEPcrack-01.cap'`| Crack the WEP key. |
+| `aircrack-ng -a2 -b [Target BSSID] -w /home/attacker/Desktop/Wordlist/password.txt '/home/attacker/Desktop/Sample Captures/WPA2crack-01.cap'` | Crack WPA2 network. |
+
 # Tools with a lot of features and deserved a standalone page
 
 | Name | Child Page |
