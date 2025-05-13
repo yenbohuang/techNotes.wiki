@@ -39,6 +39,7 @@
 | https://search.censys.io/?q= | Gather target OS information through passive footprinting. |
 | https://centralops.net | Investigate domains and IP addresses, DNS records, traceroute, nslookup, whois searches, etc. |
 | http://whois.domaintools.com | Whois lookup |
+| https://www.whois.com/whois/ | Whois lookup |
 | http://www.kloth.net/services/nslookup.php | Gather DNS Information |
 | https://www.shodan.io/ | Search IoT devices. |
 | https://mattw.io/youtube-metadata/ | Collects singular details of a video, its uploader, playlist and its creator or channel. |

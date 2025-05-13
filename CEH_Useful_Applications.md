@@ -130,3 +130,9 @@
 | OS | URL | Shared Drive | Note |
 |--|--|--|--|
 | Windows | Subgraph Vega | Preinstalled on Windows 11. | Discover vulnerabilities in the target web application. |
+
+# IoT and OT Hacking
+| OS | URL | Shared Drive | Note |
+|--|--|--|--|
+| Windows | ?? | `Z:\CEH-Tools\CEHv12 Module 18 IoT and OT Hacking\Bevywise IoT Simulator/Bevywise_MQTTRoute_Win_64.exe` | MQTT broker |
+| Windows | ?? | `Z:\CEH-Tools\CEHv12 Module 18 IoT and OT Hacking\Bevywise IoT Simulator\Bevywise_IoTSimulator_Win_64.exe` | MQTT client. Run by `C:\Bevywise\IotSimulator\bin\runsimulator.bat`. |
