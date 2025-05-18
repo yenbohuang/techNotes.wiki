@@ -9,6 +9,7 @@
 | https://bookshelf.vitalsource.com | Training manual |
 | https://eccouncil.learnondemand.net/User/Register?OrganizationId=1133 | iLab |
 | https://www.eccexam.com/ | Exam center |
+| https://www.hackerverse.com/ | Hackerverse is a global cybersecurity competition ecosystem designed by EC-Council to support and advance the cybersecurity community worldwide. |
 
 ## How to share the badge on LinkedIn?
 
