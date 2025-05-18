@@ -70,6 +70,12 @@
 |--|--|
 | https://www.sisik.eu/apk-tool | Sixo Online APK Analyzer allows you to analyze various details about Android APK files. It can decompile binary XML files and resources. |
 
+## Cryptography
+
+| URL | Note |
+|--|--|
+| https://www.rmail.com/free-trial/ | RMail is an email security tool that provides open tracking, proof of delivery, email encryption, electronic signatures, large file transfer functionality, etc. |
+
 # Using iLab
 
 ## Parrot Security VM
@@ -768,6 +774,15 @@ aws iam list-role-policies
 aws iam list-group-policies
 aws iam create-user
 ```
+
+# Cryptography
+
+## Create and Use Self-signed Certificates
+
+- Open "Internet Information Services (IIS) Manager".
+- IIS -> Server Certificates -> Actions -> Create Self-Signed Certificate.
+- Expend "Sites" -> Edit Sites -> Bindings -> Add.
+- Refresh the site (e.g., GoodShopping) by right-click context menu.
 
 # Tools with a lot of features and deserved a standalone page
 

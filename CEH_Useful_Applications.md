@@ -132,7 +132,23 @@
 | Windows | Subgraph Vega | Preinstalled on Windows 11. | Discover vulnerabilities in the target web application. |
 
 # IoT and OT Hacking
+
 | OS | URL | Shared Drive | Note |
 |--|--|--|--|
 | Windows | ?? | `Z:\CEH-Tools\CEHv12 Module 18 IoT and OT Hacking\Bevywise IoT Simulator/Bevywise_MQTTRoute_Win_64.exe` | MQTT broker |
 | Windows | ?? | `Z:\CEH-Tools\CEHv12 Module 18 IoT and OT Hacking\Bevywise IoT Simulator\Bevywise_IoTSimulator_Win_64.exe` | MQTT client. Run by `C:\Bevywise\IotSimulator\bin\runsimulator.bat`. |
+
+# Cryptography
+
+| OS | URL | Shared Drive | Note |
+|--|--|--|--|
+| Windows | ?? | Preinstalled as "HashCalc". | HashCalc enables you to compute multiple hashes, checksums, and HMACs for files, text, and hex strings. |
+| Windows | ?? | Preinstalled as "MD5 Calculator". | MD5 Calculator is a simple application that calculates the MD5 hash of a given file, and it can be used with large files (e.g., multiple gigabytes). |
+| Windows | ?? | ` E:\CEH-Tools\CEHv12 Module 20 Cryptography\MD5 and MD6 Hash Calculators\HashMyFiles` | HashMyFiles is a small utility that allows you to calculate the MD5 and SHA1 hashes of one or more files in your system. |
+| Windows | ?? | ` E:\CEH-Tools\CEHv12 Module 20 Cryptography\Cryptography Tools\CryptoForge` | CryptoForge is a file encryption software. Integrated in context menu as "Encrypt". Preinstalled as "CryptoForge Text". |
+| Windows | ?? | `E:\CEH-Tools\CEHv12 Module 20 Cryptography\Cryptography Tools\BCTextEncoder` | BCTextEncoder simplifies encoding and decoding text data. |
+| Windows | ?? | Preinstalled as "VeraCrypt ". | VeraCrypt is a software used for establishing and maintaining an on-the-fly-encrypted volume (data storage device).|
+| Windows | ?? | Part of "Control Panel" as "Manage Bitlocker". | BitLocker provides offline-data and OS protection for your computer, and helps to ensure that data stored on a computer that is running Windows® is not revealed if the computer is tampered with when the installed OS is offline. |
+| Windows | ?? | `E:\CEH-Tools\CEHv12 Module 20 Cryptography\Disk Encryption Tools\Rohos Disk Encryption` | Rohos Disk Encryption creates hidden and password-protected partitions on a computer or USB flash drive, and password protects/locks access to your Internet applications. |
+| Windows | ?? | `E:\CEH-Tools\CEHv12 Module 20 Cryptography\Cryptanalysis Tools\CrypTool` | CrypTool is a freeware program that enables you to apply and analyze cryptographic mechanisms. Preinstalled as "CrypTool". |
+| Windows | ?? | `E:\CEH-Tools\CEHv12 Module 20 Cryptography\Cryptanalysis Tools\AlphaPeeler` | Use the AlphaPeeler tool to perform cryptanalysis. Preinstalled as "AlphaPeeler". |
