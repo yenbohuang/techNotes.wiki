@@ -27,6 +27,7 @@
 | https://osintframework.com/ | Lists various OSINT tools arranged by category |
 | https://www.exploit-db.com/ | CVE compliant archive of public exploits and corresponding vulnerable software. |
 | https://www.exploit-db.com/google-hacking-database | Google hacking samples. |
+| https://hackviser.com/tactics/pentesting | Welcome to Pentesting Tactics – your go-to comprehensive reference guide for conducting thorough penetration testing, tailored for both newcomers and seasoned experts in the field. |
 | https://www.cve.org/ | Identify, define, and catalog publicly disclosed cybersecurity vulnerabilities. |
 | https://cwe.mitre.org/ | Community-developed list of common software and hardware weaknesses. |
 | https://nvd.nist.gov/ | Security checklist references, security-related software flaws, product names, and impact metrics. |
@@ -97,6 +98,42 @@ service apache2 start
   - Press `Ctrl+L`.
   - `Location` bar -> `smb://10.10.1.11` (the IP address for Windows 11 VM).
   - Enter Windows username/password.
+
+# Port Numbers
+
+| TCP | UDP | Port Number | Protocol/Service |
+|--|--|--|--|
+|| V | 17 | QOTD |
+|| V | 19 | CharGEN |
+| V || 21 | FTP |
+| V || 22 | SSH |
+| V || 23 | Telnet |
+| V || 25 | SMTP |
+| V | V | 53 | DNS |
+|| V | 69 | TFTP |
+| V || 80 | HTTP |
+|| V | 123 | NTP |
+| V | V | 135 | Microsoft RPC endpoint mapper. Related to NetBIOS. |
+|| V | 137 | NetBIOS Name Service (NBNS) |
+|| V | 138 | NetBIOS |
+| V | V | 139 | NetBIOS Session Service (SMB over NetBIOS) |
+| V || 194 | IRC |
+|| V | 161 | SNMPv2 |
+| V | V | 162 | SNMP Trap |
+| V | V | 389 | LDAP, CLDAP |
+| V || 443 | HTTPS |
+| V | V | 445 | SMB over TCP (Direct Host). Related to NetBIOS. |
+|| V | 500 | ISAKMP/Internet Key Exchange (IKE) |
+|| V | 514 | Syslog |
+| V || 636 | LDAPS/LDAP over SSL |
+|| V | 1900 | SSDP |
+| V || 2049 | NFS |
+| V || 5037 | Android Debug Bridge (ADB) client. |
+|| V | 5060 | VoIP |
+| V || 5555 | Android Debug Bridge (ADB) default port. |
+| V || 6667 | IRC |
+|| V | 26000 | Quake Network Protocol |
+| V || 48101 | (IoT) Transmition Management Protocol |
 
 # Information Gathering
 
