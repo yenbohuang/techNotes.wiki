@@ -206,6 +206,12 @@ nslookup
 >> ls -d ns1.bluehost.com
 ```
 
+Find domain controller:
+```bat
+ipconfig /all
+nltest /dsgetdc:<domain name>
+```
+
 ## Linux
 
 | Command | Note |
