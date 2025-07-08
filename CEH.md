@@ -30,6 +30,7 @@
 | https://hackviser.com/tactics/pentesting | Welcome to Pentesting Tactics – your go-to comprehensive reference guide for conducting thorough penetration testing, tailored for both newcomers and seasoned experts in the field. |
 | https://www.cve.org/ | Identify, define, and catalog publicly disclosed cybersecurity vulnerabilities. |
 | https://cwe.mitre.org/ | Community-developed list of common software and hardware weaknesses. |
+| https://attack.mitre.org/ | MITRE ATT&CK® is a globally-accessible knowledge base of adversary tactics and techniques based on real-world observations. The ATT&CK knowledge base is used as a foundation for the development of specific threat models and methodologies in the private sector, in government, and in the cybersecurity product and service community. |
 | https://nvd.nist.gov/ | Security checklist references, security-related software flaws, product names, and impact metrics. |
 | https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator | CVSS Calculator |
 
