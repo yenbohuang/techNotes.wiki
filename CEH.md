@@ -27,12 +27,13 @@
 | https://osintframework.com/ | Lists various OSINT tools arranged by category |
 | https://www.exploit-db.com/ | CVE compliant archive of public exploits and corresponding vulnerable software. |
 | https://www.exploit-db.com/google-hacking-database | Google hacking samples. |
-| https://hackviser.com/tactics/pentesting | Welcome to Pentesting Tactics – your go-to comprehensive reference guide for conducting thorough penetration testing, tailored for both newcomers and seasoned experts in the field. |
+| https://hackviser.com/tactics/pentesting | Welcome to Pentesting Tactics – your go-to comprehensive reference guide for conducting thorough penetration testing, tailored for both newcomers and seasoned experts in the field. Provide free monthly CTF competition. |
 | https://www.cve.org/ | Identify, define, and catalog publicly disclosed cybersecurity vulnerabilities. |
 | https://cwe.mitre.org/ | Community-developed list of common software and hardware weaknesses. |
 | https://attack.mitre.org/ | MITRE ATT&CK® is a globally-accessible knowledge base of adversary tactics and techniques based on real-world observations. The ATT&CK knowledge base is used as a foundation for the development of specific threat models and methodologies in the private sector, in government, and in the cybersecurity product and service community. |
 | https://nvd.nist.gov/ | Security checklist references, security-related software flaws, product names, and impact metrics. |
 | https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator | CVSS Calculator |
+| https://tryhackme.com/ | Provide free-tier subscription for CTF practices.  |
 
 ## Information Gathering
 
@@ -150,6 +151,7 @@ service apache2 start
 | `traceroute www.certifiedhacker.com` | Network tracerouting. |
 | `domainfy -n www.certifiedhacker.com -t all` | [osrframework](https://www.kali.org/tools/osrframework/): Use domainfy to check with the existing domains using words and nicknames. |
 | `python3 billcipher.py` | [BillCipher](https://github.com/bahatiphill/BillCipher): Gather information such as DNS Lookup, Whois lookup, GeoIP Lookup, Subnet Lookup, Port Scanner, Page Links, Zone Transfer, HTTP Header, etc. |
+| `dirb http://www.certifiedhacker.com` | Using `dirb` to find hidden website pages. |
 
 ## Windows
 
