@@ -9,7 +9,6 @@
 | https://bookshelf.vitalsource.com | Training manual |
 | https://eccouncil.learnondemand.net/User/Register?OrganizationId=1133 | iLab |
 | https://www.eccexam.com/ | Exam center |
-| https://www.hackerverse.com/ | Hackerverse is a global cybersecurity competition ecosystem designed by EC-Council to support and advance the cybersecurity community worldwide. |
 
 ## How to share the badge on LinkedIn?
 
@@ -23,17 +22,24 @@
 ## General
 | URL | Note |
 |--|--|
-| http://www.certifiedhacker.com | Target website for hacking practice. |
 | https://osintframework.com/ | Lists various OSINT tools arranged by category |
 | https://www.exploit-db.com/ | CVE compliant archive of public exploits and corresponding vulnerable software. |
 | https://www.exploit-db.com/google-hacking-database | Google hacking samples. |
-| https://hackviser.com/tactics/pentesting | Welcome to Pentesting Tactics – your go-to comprehensive reference guide for conducting thorough penetration testing, tailored for both newcomers and seasoned experts in the field. Provide free monthly CTF competition. |
 | https://www.cve.org/ | Identify, define, and catalog publicly disclosed cybersecurity vulnerabilities. |
 | https://cwe.mitre.org/ | Community-developed list of common software and hardware weaknesses. |
 | https://attack.mitre.org/ | MITRE ATT&CK® is a globally-accessible knowledge base of adversary tactics and techniques based on real-world observations. The ATT&CK knowledge base is used as a foundation for the development of specific threat models and methodologies in the private sector, in government, and in the cybersecurity product and service community. |
 | https://nvd.nist.gov/ | Security checklist references, security-related software flaws, product names, and impact metrics. |
 | https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator | CVSS Calculator |
+
+## CTF Practicing
+
+| URL | Note |
+|--|--|
+| http://www.certifiedhacker.com | Target website for hacking practice. |
+| https://www.hackerverse.com/ | Hackerverse is a global cybersecurity competition ecosystem designed by EC-Council to support and advance the cybersecurity community worldwide. |
 | https://tryhackme.com/ | Provide free-tier subscription for CTF practices.  |
+| https://hackviser.com/tactics/pentesting | Welcome to Pentesting Tactics – your go-to comprehensive reference guide for conducting thorough penetration testing, tailored for both newcomers and seasoned experts in the field. Provide free monthly CTF competition. |
+
 
 ## Information Gathering
 
