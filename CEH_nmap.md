@@ -101,3 +101,4 @@ Enable aggressive scan by using `-A` option.
 | `nmap --script hostmap-bfk -script-args hostmap-bfk.prefix=hostmap- www.goodshopping.com` || Discover the hostnames that resolve the targeted domain. |
 | `nmap --script http-trace -d www.goodshopping.com` || detect a vulnerable server that uses the TRACE method by sending an HTTP TRACE request that shows if the method is enabled or not. |
 | `nmap -p80 --script http-waf-detect www.goodshopping.com` || Check whether Web Application Firewall is configured on the target host or domain. |
+| `nmap --script vuln 10.10.1.19` || Looking for vulnerabilities. |
