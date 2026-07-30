@@ -22,15 +22,44 @@
 ## General
 | URL | Note |
 |--|--|
-| https://osintframework.com/ | Lists various OSINT tools arranged by category |
-| https://www.exploit-db.com/ | CVE compliant archive of public exploits and corresponding vulnerable software. |
-| https://www.exploit-db.com/google-hacking-database | Google hacking samples. |
+| https://osintframework.com | Lists various OSINT tools arranged by category |
 | https://pentestmonkey.net/category/cheat-sheet | A lot of penetration testing cheat sheets. |
-| https://www.cve.org/ | Identify, define, and catalog publicly disclosed cybersecurity vulnerabilities. |
-| https://cwe.mitre.org/ | Community-developed list of common software and hardware weaknesses. |
-| https://attack.mitre.org/ | MITRE ATT&CK® is a globally-accessible knowledge base of adversary tactics and techniques based on real-world observations. The ATT&CK knowledge base is used as a foundation for the development of specific threat models and methodologies in the private sector, in government, and in the cybersecurity product and service community. |
-| https://nvd.nist.gov/ | Security checklist references, security-related software flaws, product names, and impact metrics. |
+| https://www.cve.org | Identify, define, and catalog publicly disclosed cybersecurity vulnerabilities. |
+
+## Exploit DB (https://www.exploit-db.com)
+
+CVE compliant archive of public exploits and corresponding vulnerable software.
+
+| URL | Note |
+|--|--|
+| https://www.exploit-db.com/google-hacking-database | Google hacking samples. |
+
+## MITRE (https://www.mitre.org)
+
+As a not-for-profit organization, MITRE acts in the public interest by delivering objective, cost-effective solutions to many of the world's biggest challenges. MITRE  operate FFRDCs—federally funded research and development centers—and provide technical expertise, stability, and continuity to government agency sponsors.
+
+| URL | Note |
+|--|--|
+| https://cwe.mitre.org | Community-developed list of common software and hardware weaknesses. |
+| https://attack.mitre.org | MITRE ATT&CK® is a globally-accessible knowledge base of adversary tactics and techniques based on real-world observations. The ATT&CK knowledge base is used as a foundation for the development of specific threat models and methodologies in the private sector, in government, and in the cybersecurity product and service community. |
+
+## NIST (https://nvd.nist.gov)
+
+Security checklist references, security-related software flaws, product names, and impact metrics.
+
+| URL | Note |
+|--|--|
 | https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator | CVSS Calculator |
+| https://www.nist.gov/pqcrypto | Post-Quantum Cryptography (PQC) |
+
+## FIRST (https://www.first.org)
+
+FIRST is the global Forum of Incident Response and Security Teams
+
+| URL | Note |
+|--|--|
+| https://www.first.org/global/sigs/dns | DNS Abuse SIG |
+| https://firstdotorg.github.io/dns-abuse-sig | DNS Abuse Techniques Matrix from FIRST |
 
 ## CTF Practicing
 
