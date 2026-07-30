@@ -52,6 +52,7 @@ Security checklist references, security-related software flaws, product names, a
 | https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator | CVSS Calculator |
 | https://www.nist.gov/cyberframework | Cybersecurity Framework (CSF) |
 | https://www.nist.gov/pqcrypto | Post-Quantum Cryptography (PQC) |
+| https://csrc.nist.gov/publications/fips | Federal Information Processing Standards (FIPS) |
 
 ## FIRST (https://www.first.org)
 
@@ -61,6 +62,12 @@ FIRST is the global Forum of Incident Response and Security Teams
 |--|--|
 | https://www.first.org/global/sigs/dns | DNS Abuse SIG |
 | https://firstdotorg.github.io/dns-abuse-sig | DNS Abuse Techniques Matrix from FIRST |
+
+## Center for Internet Security (CIS, https://www.cisecurity.org/)
+
+| URL | Note |
+|--|--|
+| https://www.cisecurity.org/cis-benchmarks | The CIS Benchmarks are prescriptive configuration recommendations for more than 25+ vendor product families. |
 
 ## CTF Practicing
 
